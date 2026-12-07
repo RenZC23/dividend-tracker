@@ -1,244 +1,31 @@
 {
   "data": {
     "version": 1,
-    "updatedAt": "2026-12-04T11:20:59.125Z",
-    "startedAt": "2026-12-04T11:19:40.262Z",
+    "updatedAt": "2026-12-07T09:45:46.885Z",
+    "startedAt": "2026-12-07T09:45:27.094Z",
     "reason": "github-after-close",
-    "cutoff": "2026-12-04",
-    "latestQuoteDate": "2026-12-04",
-    "earliestQuoteDate": "2026-12-04",
+    "cutoff": "2026-12-07",
+    "latestQuoteDate": "2026-12-07",
+    "earliestQuoteDate": "2026-12-07",
     "total": 54,
     "available": 54,
     "successful": 54,
-    "errors": [
-      {
-        "code": "601628",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601601",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601318",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601336",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601928",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600011",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600900",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601985",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "003816",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600886",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600795",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600023",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601991",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600236",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600019",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000708",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600018",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601298",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "001872",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600377",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601872",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600096",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601919",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "002001",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000157",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601668",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601186",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601390",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601669",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601800",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600036",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601166",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601838",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601288",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601939",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601398",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601328",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600941",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601728",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600050",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600938",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601857",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600028",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601225",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600188",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601006",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600025",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000333",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600690",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600887",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000651",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600519",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600901",
-        "message": "push2his.eastmoney.com: fetch failed"
-      }
-    ],
+    "errors": [],
     "quotes": {
       "600011": {
         "code": "600011",
         "name": "华能国际",
-        "price": 7.65,
-        "change": -0.13,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1200.9,
+        "price": 7.71,
+        "change": 0.78,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1210.32,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.4,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-03",
@@ -253,64 +40,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:52.285Z"
+          "fetchedAt": "2026-12-07T09:45:33.323Z"
         },
         "dividendAmount": 0.4,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中下偏上",
-            "close": 7.65,
-            "mid": 7.723000000000001,
-            "upper": 7.963008333188663,
-            "lower": 7.482991666811339,
-            "position": 0.3479219470629428,
+            "close": 7.71,
+            "mid": 7.727000000000001,
+            "upper": 7.963313351294421,
+            "lower": 7.490686648705581,
+            "position": 0.4640308092901168,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 7.65,
-            "mid": 7.211000000000001,
-            "upper": 7.9929693088606495,
-            "lower": 6.429030691139353,
-            "position": 0.7807015537730213,
+            "close": 7.71,
+            "mid": 7.242000000000002,
+            "upper": 8.051014214955462,
+            "lower": 6.432985785044542,
+            "position": 0.7892409004369372,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 7.65,
-            "mid": 7.085000000000001,
-            "upper": 8.069388134833005,
-            "lower": 6.1006118651669965,
-            "position": 0.786980297713487,
+            "close": 7.71,
+            "mid": 7.088000000000001,
+            "upper": 8.079596692209087,
+            "lower": 6.096403307790915,
+            "position": 0.8136355762816752,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:52.286Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:33.324Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600018": {
         "code": "600018",
         "name": "上港集团",
-        "price": 5.97,
-        "change": 1.88,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1389.81,
+        "price": 6.02,
+        "change": 0.84,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1401.45,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.245,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-13",
@@ -345,64 +130,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:05.801Z"
+          "fetchedAt": "2026-12-07T09:45:36.987Z"
         },
         "dividendAmount": 0.245,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 5.97,
-            "mid": 5.8595,
-            "upper": 6.056017174821948,
-            "lower": 5.662982825178052,
-            "position": 0.7811459102750616,
+            "close": 6.02,
+            "mid": 5.872999999999999,
+            "upper": 6.074603571396937,
+            "lower": 5.671396428603062,
+            "position": 0.8645768747582648,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 5.97,
-            "mid": 5.444,
-            "upper": 6.025975944520046,
-            "lower": 4.862024055479954,
-            "position": 0.9519087128539226,
+            "close": 6.02,
+            "mid": 5.490500000000001,
+            "upper": 6.099875910255731,
+            "lower": 4.8811240897442705,
+            "position": 0.9344608894842833,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 5.97,
-            "mid": 5.240499999999999,
-            "upper": 5.9595125172762975,
-            "lower": 4.521487482723701,
-            "position": 1.0072929764584837,
+            "close": 6.02,
+            "mid": 5.242999999999999,
+            "upper": 5.9724134629961245,
+            "lower": 4.513586537003874,
+            "position": 1.0326197276428168,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:05.801Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:36.988Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600019": {
         "code": "600019",
         "name": "宝钢股份",
-        "price": 6.09,
-        "change": 0.33,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1326.53,
+        "price": 6.14,
+        "change": 0.82,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1337.42,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.31,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-25",
@@ -427,64 +210,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:01.817Z"
+          "fetchedAt": "2026-12-07T09:45:35.360Z"
         },
         "dividendAmount": 0.31,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中下偏上",
-            "close": 6.09,
-            "mid": 6.1655,
-            "upper": 6.34521922546016,
-            "lower": 5.9857807745398395,
-            "position": 0.28995012969066974,
+            "close": 6.14,
+            "mid": 6.165,
+            "upper": 6.344944435868409,
+            "lower": 5.985055564131591,
+            "position": 0.43053411215703674,
             "samples": 20
           },
           "week": {
-            "label": "中上偏下",
-            "close": 6.09,
-            "mid": 5.8985,
-            "upper": 6.289819562506144,
-            "lower": 5.507180437493856,
-            "position": 0.7446849306147234,
+            "label": "中上偏上",
+            "close": 6.14,
+            "mid": 5.916500000000001,
+            "upper": 6.317362819428293,
+            "lower": 5.515637180571709,
+            "position": 0.7787736716500083,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 6.09,
-            "mid": 6.324499999999999,
-            "upper": 7.363574876993952,
-            "lower": 5.285425123006045,
-            "position": 0.38715923886139564,
+            "close": 6.14,
+            "mid": 6.326999999999999,
+            "upper": 7.364044647062024,
+            "lower": 5.289955352937974,
+            "position": 0.409839947330245,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:01.817Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:35.360Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600023": {
         "code": "600023",
         "name": "浙能电力",
-        "price": 5.41,
-        "change": -0.37,
-        "quoteDate": "2026-12-04",
-        "marketCap": 725.41,
+        "price": 5.46,
+        "change": 0.92,
+        "quoteDate": "2026-12-07",
+        "marketCap": 732.12,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-30",
@@ -509,64 +290,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:57.763Z"
+          "fetchedAt": "2026-12-07T09:45:34.404Z"
         },
         "dividendAmount": 0.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中下偏上",
-            "close": 5.41,
-            "mid": 5.478,
-            "upper": 5.773066094290754,
-            "lower": 5.182933905709246,
-            "position": 0.3847715794601034,
+            "close": 5.46,
+            "mid": 5.476,
+            "upper": 5.770984745368299,
+            "lower": 5.181015254631701,
+            "position": 0.47287995353789664,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 5.41,
-            "mid": 5.1690000000000005,
-            "upper": 5.640079611106234,
-            "lower": 4.697920388893767,
-            "position": 0.7557954051907072,
+            "close": 5.46,
+            "mid": 5.189,
+            "upper": 5.673640072631226,
+            "lower": 4.704359927368774,
+            "position": 0.7795889313575294,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 5.41,
-            "mid": 5.0115,
-            "upper": 5.752695655680738,
-            "lower": 4.270304344319261,
-            "position": 0.7688224067058278,
+            "close": 5.46,
+            "mid": 5.013999999999999,
+            "upper": 5.760870805427551,
+            "lower": 4.267129194572448,
+            "position": 0.7985790827268209,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:57.764Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:34.405Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600025": {
         "code": "600025",
         "name": "华能水电",
-        "price": 11.64,
-        "change": 0.52,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2168.66,
+        "price": 11.8,
+        "change": 1.37,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2198.47,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.205,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-29",
@@ -581,64 +360,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:45.815Z"
+          "fetchedAt": "2026-12-07T09:45:44.386Z"
         },
         "dividendAmount": 0.205,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 11.64,
-            "mid": 11.325,
-            "upper": 11.927112946215242,
-            "lower": 10.722887053784756,
-            "position": 0.7615788300019339,
+            "close": 11.8,
+            "mid": 11.3655,
+            "upper": 11.980852744367002,
+            "lower": 10.750147255633,
+            "position": 0.8530495345778945,
             "samples": 20
           },
           "week": {
-            "label": "上",
-            "close": 11.64,
-            "mid": 10.266499999999999,
-            "upper": 11.627283230349345,
-            "lower": 8.905716769650653,
-            "position": 1.0046725919922568,
+            "label": "中上偏上",
+            "close": 11.8,
+            "mid": 10.354500000000002,
+            "upper": 11.86473806070434,
+            "lower": 8.844261939295663,
+            "position": 0.9785669351114925,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 11.64,
-            "mid": 9.645749999999998,
-            "upper": 11.172659542179888,
-            "lower": 8.118840457820108,
-            "position": 1.1530347557959835,
+            "close": 11.8,
+            "mid": 9.653749999999999,
+            "upper": 11.223447024906397,
+            "lower": 8.0840529750936,
+            "position": 1.1836510377306677,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:45.816Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:44.386Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600028": {
         "code": "600028",
         "name": "中国石化",
-        "price": 5.73,
-        "change": -1.04,
-        "quoteDate": "2026-12-04",
-        "marketCap": 6916.94,
+        "price": 5.86,
+        "change": 2.27,
+        "quoteDate": "2026-12-07",
+        "marketCap": 7073.87,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.217,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-17",
@@ -663,64 +440,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:40.762Z"
+          "fetchedAt": "2026-12-07T09:45:43.178Z"
         },
         "dividendAmount": 0.217,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏上",
-            "close": 5.73,
-            "mid": 5.802000000000001,
-            "upper": 6.029297162322807,
-            "lower": 5.574702837677195,
-            "position": 0.3416170284217033,
+            "label": "中上偏下",
+            "close": 5.86,
+            "mid": 5.8050000000000015,
+            "upper": 6.033691932520587,
+            "lower": 5.576308067479416,
+            "position": 0.6202491040978195,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 5.73,
-            "mid": 5.402000000000001,
-            "upper": 6.045579054973048,
-            "lower": 4.758420945026954,
-            "position": 0.7548249492160181,
+            "close": 5.86,
+            "mid": 5.44075,
+            "upper": 6.096526448189473,
+            "lower": 4.784973551810528,
+            "position": 0.8196592384169206,
             "samples": 20
           },
           "month": {
             "label": "中上偏下",
-            "close": 5.73,
-            "mid": 5.451600000000001,
-            "upper": 6.380382514908631,
-            "lower": 4.5228174850913705,
-            "position": 0.6498736224741415,
+            "close": 5.86,
+            "mid": 5.458100000000001,
+            "upper": 6.396356233659016,
+            "lower": 4.519843766340986,
+            "position": 0.714173903451016,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:40.763Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:43.179Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600036": {
         "code": "600036",
         "name": "招商银行",
-        "price": 42.18,
-        "change": 0.31,
-        "quoteDate": "2026-12-04",
-        "marketCap": 10637.73,
+        "price": 42.44,
+        "change": 0.62,
+        "quoteDate": "2026-12-07",
+        "marketCap": 10703.3,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 2.016,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-16",
@@ -739,70 +514,68 @@
               "cashPerShare": 1.003,
               "bonusPer10": 0,
               "transferPer10": 0,
-              "plan": "10派10.03元(含税)",
+              "plan": "10派10.03元(含税,扣税后9.027元)",
               "progress": "实施分配"
             }
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:23.979Z"
+          "fetchedAt": "2026-12-07T09:45:40.016Z"
         },
         "dividendAmount": 2.016,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 42.18,
-            "mid": 42.896,
-            "upper": 44.022772381628165,
-            "lower": 41.769227618371836,
-            "position": 0.1822783324856637,
+            "label": "中下偏上",
+            "close": 42.44,
+            "mid": 42.86749999999999,
+            "upper": 44.01002133459292,
+            "lower": 41.724978665407065,
+            "position": 0.3129137780379786,
             "samples": 20
           },
           "week": {
             "label": "中上偏下",
-            "close": 42.18,
-            "mid": 41.183499999999995,
-            "upper": 44.449930926868035,
-            "lower": 37.917069073131955,
-            "position": 0.6525365180391984,
+            "close": 42.44,
+            "mid": 41.345499999999994,
+            "upper": 44.52252675468746,
+            "lower": 38.168473245312526,
+            "position": 0.6722522478580247,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 42.18,
-            "mid": 39.7097,
-            "upper": 44.11612939805008,
-            "lower": 35.30327060194992,
-            "position": 0.7803063179785829,
+            "close": 42.44,
+            "mid": 39.722699999999996,
+            "upper": 44.159633089421106,
+            "lower": 35.285766910578886,
+            "position": 0.8062137680731319,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 650,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:23.979Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:40.017Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600050": {
         "code": "600050",
         "name": "中国联通",
-        "price": 4.34,
-        "change": -0.69,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1356.88,
+        "price": 4.37,
+        "change": 0.69,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1366.26,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.0523,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-26",
@@ -817,64 +590,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:37.903Z"
+          "fetchedAt": "2026-12-07T09:45:43.532Z"
         },
         "dividendAmount": 0.0523,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中下偏上",
-            "close": 4.34,
-            "mid": 4.409000000000001,
-            "upper": 4.580685759456049,
-            "lower": 4.237314240543952,
-            "position": 0.29905147573504814,
+            "close": 4.37,
+            "mid": 4.408000000000001,
+            "upper": 4.580348484182486,
+            "lower": 4.2356515158175165,
+            "position": 0.38975824133223513,
             "samples": 20
           },
           "week": {
-            "label": "中",
-            "close": 4.34,
-            "mid": 4.33,
-            "upper": 4.53600970850909,
-            "lower": 4.123990291490911,
-            "position": 0.5242707008139826,
+            "label": "中上偏下",
+            "close": 4.37,
+            "mid": 4.3275,
+            "upper": 4.5302683407240885,
+            "lower": 4.124731659275911,
+            "position": 0.6047993977961064,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 4.34,
-            "mid": 4.768300000000001,
-            "upper": 5.703975819929104,
-            "lower": 3.8326241800708973,
-            "position": 0.27112799600162085,
+            "close": 4.37,
+            "mid": 4.769800000000001,
+            "upper": 5.70281695590166,
+            "lower": 3.836783044098341,
+            "position": 0.28574880259617724,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:37.904Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:43.532Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600096": {
         "code": "600096",
         "name": "云天化",
-        "price": 24.82,
-        "change": -2.01,
-        "quoteDate": "2026-12-04",
-        "marketCap": 452.47,
+        "price": 25.28,
+        "change": 1.85,
+        "quoteDate": "2026-12-07",
+        "marketCap": 460.85,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.4,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-05-14",
@@ -899,64 +670,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:12.438Z"
+          "fetchedAt": "2026-12-07T09:45:37.786Z"
         },
         "dividendAmount": 1.4,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 24.82,
-            "mid": 25.595,
-            "upper": 26.95960250622663,
-            "lower": 24.230397493773367,
-            "position": 0.2160345241696019,
+            "label": "中下偏上",
+            "close": 25.28,
+            "mid": 25.574999999999996,
+            "upper": 26.945744323351363,
+            "lower": 24.20425567664863,
+            "position": 0.3923942288235264,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 24.82,
-            "mid": 27.747000000000003,
-            "upper": 31.616527619748958,
-            "lower": 23.87747238025105,
-            "position": 0.12178846003560764,
+            "close": 25.28,
+            "mid": 27.581,
+            "upper": 31.572831158754088,
+            "lower": 23.58916884124591,
+            "position": 0.21178640722893505,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 24.82,
-            "mid": 28.725500000000004,
-            "upper": 39.48734644937848,
-            "lower": 17.96365355062153,
-            "position": 0.31854879558212074,
+            "close": 25.28,
+            "mid": 28.7485,
+            "upper": 39.4787810308025,
+            "lower": 18.0182189691975,
+            "position": 0.33837795160987527,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:12.438Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:37.787Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600188": {
         "code": "600188",
         "name": "兖矿能源",
-        "price": 15.9,
-        "change": -3.28,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1595.86,
+        "price": 16.31,
+        "change": 2.58,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1637.01,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.52,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-24",
@@ -981,64 +750,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:44.876Z"
+          "fetchedAt": "2026-12-07T09:45:44.054Z"
         },
         "dividendAmount": 0.52,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "下",
-            "close": 15.9,
-            "mid": 16.987499999999997,
-            "upper": 17.86458323436262,
-            "lower": 16.110416765637375,
-            "position": -0.11995256401764677,
+            "label": "中下偏下",
+            "close": 16.31,
+            "mid": 16.930999999999997,
+            "upper": 17.829529910464863,
+            "lower": 16.03247008953513,
+            "position": 0.1544355436767173,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 15.9,
-            "mid": 19.421499999999998,
-            "upper": 23.19090990076696,
-            "lower": 15.652090099233035,
-            "position": 0.03288444442146272,
+            "close": 16.31,
+            "mid": 19.2605,
+            "upper": 23.26533445350741,
+            "lower": 15.25566554649259,
+            "position": 0.13163271362990156,
             "samples": 20
           },
           "month": {
-            "label": "中下偏上",
-            "close": 15.9,
-            "mid": 16.306999999999995,
-            "upper": 23.752820572643415,
-            "lower": 8.861179427356575,
-            "position": 0.47266923128020655,
+            "label": "中",
+            "close": 16.31,
+            "mid": 16.327499999999997,
+            "upper": 23.770982719802603,
+            "lower": 8.88401728019739,
+            "position": 0.4988244750032507,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:44.876Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:44.055Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600236": {
         "code": "600236",
         "name": "桂冠电力",
-        "price": 9.78,
-        "change": 0.62,
-        "quoteDate": "2026-12-04",
-        "marketCap": 770.9,
+        "price": 9.89,
+        "change": 1.12,
+        "quoteDate": "2026-12-07",
+        "marketCap": 779.57,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.363,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-16",
@@ -1063,64 +830,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:01.718Z"
+          "fetchedAt": "2026-12-07T09:45:35.562Z"
         },
         "dividendAmount": 0.363,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 9.78,
-            "mid": 9.2865,
-            "upper": 9.97660941161529,
-            "lower": 8.596390588384711,
-            "position": 0.8575519995046145,
+            "close": 9.89,
+            "mid": 9.329500000000001,
+            "upper": 10.056506877546562,
+            "lower": 8.60249312245344,
+            "position": 0.8854846613635386,
             "samples": 20
           },
           "week": {
             "label": "中上偏下",
-            "close": 9.78,
-            "mid": 9.691,
-            "upper": 10.749355327855442,
-            "lower": 8.63264467214456,
-            "position": 0.5420463702773342,
+            "close": 9.89,
+            "mid": 9.6565,
+            "upper": 10.638951525521742,
+            "lower": 8.674048474478257,
+            "position": 0.61883537962649,
             "samples": 20
           },
           "month": {
             "label": "中上偏下",
-            "close": 9.78,
-            "mid": 8.21405,
-            "upper": 11.635441791362105,
-            "lower": 4.792658208637896,
-            "position": 0.7288469277259493,
+            "close": 9.89,
+            "mid": 8.219550000000002,
+            "upper": 11.6513312561409,
+            "lower": 4.787768743859104,
+            "position": 0.7433794399061511,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:01.719Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:35.563Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600377": {
         "code": "600377",
-        "name": "宁沪高速",
-        "price": 14.56,
-        "change": 1.53,
-        "quoteDate": "2026-12-04",
-        "marketCap": 733.5,
+        "name": "XD宁沪高",
+        "price": 14.4,
+        "change": 0.63,
+        "quoteDate": "2026-12-07",
+        "marketCap": 725.44,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
-          "amount": 0.49,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "amount": 0.74,
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-13",
@@ -1131,68 +896,76 @@
               "transferPer10": 0,
               "plan": "10派4.90元(含税,扣税后4.41元)",
               "progress": "实施分配"
+            },
+            {
+              "exDate": "2026-12-07",
+              "reportDate": "2026-06-30",
+              "cashPer10": 2.5,
+              "cashPerShare": 0.25,
+              "bonusPer10": 0,
+              "transferPer10": 0,
+              "plan": "10派2.50元(含税,扣税后2.25元)",
+              "progress": "实施分配"
             }
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:07.538Z"
+          "fetchedAt": "2026-12-07T09:45:36.589Z"
         },
-        "dividendAmount": 0.49,
+        "dividendAmount": 0.74,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏下",
-            "close": 14.56,
-            "mid": 14.352499999999997,
-            "upper": 14.958003922365492,
-            "lower": 13.746996077634503,
-            "position": 0.6713448850912247,
+            "close": 14.4,
+            "mid": 14.136999999999997,
+            "upper": 14.727562443777114,
+            "lower": 13.54643755622288,
+            "position": 0.7226690867081804,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 14.56,
-            "mid": 13.0845,
-            "upper": 14.868994045941314,
-            "lower": 11.300005954058687,
-            "position": 0.9134225057673644,
+            "close": 14.4,
+            "mid": 12.9565,
+            "upper": 14.817169503162773,
+            "lower": 11.095830496837227,
+            "position": 0.887898011319671,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 14.56,
-            "mid": 12.784000000000002,
-            "upper": 15.105701100486455,
-            "lower": 10.46229889951355,
-            "position": 0.8824781750820301,
+            "close": 14.4,
+            "mid": 12.538500000000003,
+            "upper": 14.87425919135514,
+            "lower": 10.202740808644865,
+            "position": 0.8984785775198023,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:07.538Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:36.590Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600519": {
         "code": "600519",
         "name": "贵州茅台",
-        "price": 1513,
-        "change": 1.89,
-        "quoteDate": "2026-12-04",
-        "marketCap": 18913.73,
+        "price": 1532.88,
+        "change": 1.31,
+        "quoteDate": "2026-12-07",
+        "marketCap": 19162.25,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 51.98123,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-19",
@@ -1217,64 +990,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:55.332Z"
+          "fetchedAt": "2026-12-07T09:45:46.335Z"
         },
         "dividendAmount": 51.98123,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "上",
-            "close": 1513,
-            "mid": 1458.679,
-            "upper": 1510.310868414769,
-            "lower": 1407.0471315852312,
-            "position": 1.0260413933079928,
+            "close": 1532.88,
+            "mid": 1463.0735,
+            "upper": 1523.5076232334845,
+            "lower": 1402.6393767665154,
+            "position": 1.0775420926543917,
             "samples": 20
           },
           "week": {
-            "label": "上",
-            "close": 1513,
-            "mid": 1345.2884999999999,
-            "upper": 1510.4361717698434,
-            "lower": 1180.1408282301563,
-            "position": 1.0077622294116553,
+            "label": "中上偏上",
+            "close": 1532.88,
+            "mid": 1357.062,
+            "upper": 1539.541961376585,
+            "lower": 1174.5820386234147,
+            "position": 0.9817460467266413,
             "samples": 20
           },
           "month": {
-            "label": "中上偏上",
-            "close": 1513,
-            "mid": 1372.84245,
-            "upper": 1516.7669810869209,
-            "lower": 1228.9179189130793,
-            "position": 0.9869133459790609,
+            "label": "上",
+            "close": 1532.88,
+            "mid": 1373.8364500000002,
+            "upper": 1521.8360926421026,
+            "lower": 1225.836807357898,
+            "position": 1.0373105879201487,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:55.332Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:46.335Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600690": {
         "code": "600690",
         "name": "海尔智家",
-        "price": 22.36,
-        "change": 2.52,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2079.15,
+        "price": 22.8,
+        "change": 1.97,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2120.07,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.89151,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-08-21",
@@ -1289,64 +1060,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:50.720Z"
+          "fetchedAt": "2026-12-07T09:45:46.885Z"
         },
         "dividendAmount": 0.89151,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 22.36,
-            "mid": 22.060000000000002,
-            "upper": 23.333624748503265,
-            "lower": 20.78637525149674,
-            "position": 0.6177740933318667,
+            "label": "中上偏上",
+            "close": 22.8,
+            "mid": 22.119000000000003,
+            "upper": 23.414760780391198,
+            "lower": 20.82323921960881,
+            "position": 0.7627799862079484,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 22.36,
-            "mid": 21.159200000000002,
-            "upper": 22.790855061586242,
-            "lower": 19.52754493841376,
-            "position": 0.8679699307378791,
+            "close": 22.8,
+            "mid": 21.2549,
+            "upper": 23.029493350601765,
+            "lower": 19.480306649398234,
+            "position": 0.9353391720632946,
             "samples": 20
           },
           "month": {
-            "label": "中下偏上",
-            "close": 22.36,
-            "mid": 22.745600000000003,
-            "upper": 26.885325324221405,
-            "lower": 18.6058746757786,
-            "position": 0.4534268617118302,
+            "label": "中",
+            "close": 22.8,
+            "mid": 22.7676,
+            "upper": 26.903569555013675,
+            "lower": 18.631630444986328,
+            "position": 0.5039168566848762,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 650,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:50.721Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:46.885Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600795": {
         "code": "600795",
         "name": "国电电力",
-        "price": 5.47,
-        "change": 0.74,
-        "quoteDate": "2026-12-04",
-        "marketCap": 975.61,
+        "price": 5.52,
+        "change": 0.91,
+        "quoteDate": "2026-12-07",
+        "marketCap": 984.53,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.141,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-13",
@@ -1361,64 +1130,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:57.482Z"
+          "fetchedAt": "2026-12-07T09:45:34.474Z"
         },
         "dividendAmount": 0.141,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏下",
-            "close": 5.47,
-            "mid": 5.4445,
-            "upper": 5.590304663848588,
-            "lower": 5.298695336151411,
-            "position": 0.5874457624568191,
+            "close": 5.52,
+            "mid": 5.449999999999999,
+            "upper": 5.598458748479165,
+            "lower": 5.301541251520834,
+            "position": 0.7357557258062969,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 5.47,
-            "mid": 5.266,
-            "upper": 5.629945050797507,
-            "lower": 4.902054949202493,
-            "position": 0.7802620884017765,
+            "close": 5.52,
+            "mid": 5.2955,
+            "upper": 5.6408968731763505,
+            "lower": 4.950103126823649,
+            "position": 0.8249884660730208,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 5.47,
-            "mid": 4.8863,
-            "upper": 5.660082941140472,
-            "lower": 4.112517058859528,
-            "position": 0.8771729570179521,
+            "close": 5.52,
+            "mid": 4.8888,
+            "upper": 5.670393909904625,
+            "lower": 4.107206090095374,
+            "position": 0.9037902496432082,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:57.482Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:34.474Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600886": {
         "code": "600886",
         "name": "国投电力",
-        "price": 16.25,
-        "change": -0.25,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1300.73,
+        "price": 16.44,
+        "change": 1.17,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1315.94,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.5081,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-08-07",
@@ -1433,64 +1200,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:56.796Z"
+          "fetchedAt": "2026-12-07T09:45:34.396Z"
         },
         "dividendAmount": 0.5081,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏下",
-            "close": 16.25,
-            "mid": 16.095000000000002,
-            "upper": 16.791405054548,
-            "lower": 15.398594945452004,
-            "position": 0.6112858091621695,
+            "close": 16.44,
+            "mid": 16.131,
+            "upper": 16.82054767782946,
+            "lower": 15.44145232217054,
+            "position": 0.72405992358111,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 16.25,
-            "mid": 15.1007,
-            "upper": 17.0126151759427,
-            "lower": 13.188784824057302,
-            "position": 0.8005624973485865,
+            "close": 16.44,
+            "mid": 15.2071,
+            "upper": 17.167832301972915,
+            "lower": 13.246367698027088,
+            "position": 0.8143978397151515,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 16.25,
-            "mid": 13.992949999999997,
-            "upper": 16.401458623609223,
-            "lower": 11.584441376390773,
-            "position": 0.9685575915891351,
+            "close": 16.44,
+            "mid": 14.002449999999996,
+            "upper": 16.447712478753555,
+            "lower": 11.557187521246437,
+            "position": 0.9984229752796343,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:56.797Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:34.397Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600887": {
         "code": "600887",
         "name": "伊利股份",
-        "price": 33.39,
-        "change": 1.46,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2112.04,
+        "price": 34.95,
+        "change": 4.67,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2210.71,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.38,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-17",
@@ -1515,47 +1280,45 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:51.337Z"
+          "fetchedAt": "2026-12-07T09:45:45.466Z"
         },
         "dividendAmount": 1.38,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏上",
-            "close": 33.39,
-            "mid": 32.449999999999996,
-            "upper": 34.17264912271768,
-            "lower": 30.727350877282316,
-            "position": 0.7728355959445306,
+            "label": "上",
+            "close": 34.95,
+            "mid": 32.640499999999996,
+            "upper": 34.571597874267376,
+            "lower": 30.709402125732613,
+            "position": 1.097975905513382,
             "samples": 20
           },
           "week": {
-            "label": "中上偏上",
-            "close": 33.39,
-            "mid": 28.46,
-            "upper": 33.589023298835755,
-            "lower": 23.330976701164246,
-            "position": 0.9805983237704408,
+            "label": "上",
+            "close": 34.95,
+            "mid": 28.8555,
+            "upper": 34.6608371133811,
+            "lower": 23.0501628866189,
+            "position": 1.0249049177482212,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 33.39,
-            "mid": 27.226999999999997,
-            "upper": 31.778255211477376,
-            "lower": 22.675744788522618,
-            "position": 1.1770659646220365,
+            "close": 34.95,
+            "mid": 27.304999999999996,
+            "upper": 32.30720151533302,
+            "lower": 22.302798484666972,
+            "position": 1.2641635364515136,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:51.337Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:45.466Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
@@ -1563,16 +1326,16 @@
         "code": "600900",
         "name": "长江电力",
         "price": 31.15,
-        "change": 0.48,
-        "quoteDate": "2026-12-04",
+        "change": 0,
+        "quoteDate": "2026-12-07",
         "marketCap": 7621.85,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-02-12",
@@ -1597,7 +1360,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:52.634Z"
+          "fetchedAt": "2026-12-07T09:45:33.465Z"
         },
         "dividendAmount": 1,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1605,19 +1368,19 @@
           "day": {
             "label": "中上偏下",
             "close": 31.15,
-            "mid": 30.806,
-            "upper": 32.28746414063925,
-            "lower": 29.324535859360747,
-            "position": 0.6161013589743601,
+            "mid": 30.871999999999996,
+            "upper": 32.289908318615836,
+            "lower": 29.454091681384156,
+            "position": 0.5980317261525715,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
             "close": 31.15,
-            "mid": 29.163000000000004,
-            "upper": 31.381216400624613,
-            "lower": 26.944783599375395,
-            "position": 0.9478823615767362,
+            "mid": 29.2755,
+            "upper": 31.651559553125722,
+            "lower": 26.89944044687428,
+            "position": 0.8944556014040308,
             "samples": 20
           },
           "month": {
@@ -1629,32 +1392,30 @@
             "position": 1.0353733563674214,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:52.635Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:33.466Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600901": {
         "code": "600901",
         "name": "江苏金租",
-        "price": 8,
-        "change": 0.88,
-        "quoteDate": "2026-12-04",
-        "marketCap": 463.35,
+        "price": 8.05,
+        "change": 0.63,
+        "quoteDate": "2026-12-07",
+        "marketCap": 466.25,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-12",
@@ -1679,64 +1440,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:59.125Z"
+          "fetchedAt": "2026-12-07T09:45:46.208Z"
         },
         "dividendAmount": 0.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 8,
-            "mid": 7.777500000000002,
-            "upper": 8.043498120294112,
-            "lower": 7.511501879705891,
-            "position": 0.9182360381982836,
+            "close": 8.05,
+            "mid": 7.802000000000002,
+            "upper": 8.073558465159902,
+            "lower": 7.5304415348401035,
+            "position": 0.9566235853740933,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 8,
-            "mid": 7.0295000000000005,
-            "upper": 8.070969634698967,
-            "lower": 5.988030365301034,
-            "position": 0.9659281306269287,
+            "close": 8.05,
+            "mid": 7.105500000000001,
+            "upper": 8.210008487971008,
+            "lower": 6.000991512028994,
+            "position": 0.9275657499631604,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 8,
-            "mid": 6.309500000000001,
-            "upper": 7.8178298710825835,
-            "lower": 4.801170128917418,
-            "position": 1.0603880266544965,
+            "close": 8.05,
+            "mid": 6.312,
+            "upper": 7.831652591877499,
+            "lower": 4.7923474081225015,
+            "position": 1.0718412251884288,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:59.125Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:46.208Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600919": {
         "code": "600919",
         "name": "江苏银行",
-        "price": 13.79,
-        "change": 1.62,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2530.65,
+        "price": 13.76,
+        "change": -0.22,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2525.14,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
         "source": "东方财富不复权日线",
         "verified": true,
         "dividend": {
           "amount": 0.5641,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-14",
@@ -1761,44 +1520,44 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:29.653Z"
+          "fetchedAt": "2026-12-07T09:45:40.050Z"
         },
         "dividendAmount": 0.5641,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 13.79,
-            "mid": 13.421000000000001,
-            "upper": 14.032682924397928,
-            "lower": 12.809317075602074,
-            "position": 0.801626860324081,
+            "close": 13.76,
+            "mid": 13.467999999999998,
+            "upper": 14.030195695465554,
+            "lower": 12.905804304534442,
+            "position": 0.759696047439669,
             "samples": 20
           },
           "week": {
-            "label": "上",
-            "close": 13.79,
-            "mid": 12.441500000000001,
-            "upper": 13.747260697830963,
-            "lower": 11.13573930216904,
-            "position": 1.0163656718417207,
+            "label": "中上偏上",
+            "close": 13.76,
+            "mid": 12.551,
+            "upper": 13.912189185969387,
+            "lower": 11.189810814030613,
+            "position": 0.94409697507955,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 13.79,
-            "mid": 11.100600000000002,
-            "upper": 13.563157646025775,
-            "lower": 8.638042353974228,
-            "position": 1.046058283009195,
+            "close": 13.76,
+            "mid": 11.099100000000002,
+            "upper": 13.555131017719445,
+            "lower": 8.643068982280559,
+            "position": 1.041707327961759,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:29.653Z",
+        "fetchedAt": "2026-12-07T09:45:40.051Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1806,17 +1565,17 @@
       "600938": {
         "code": "600938",
         "name": "中国海油",
-        "price": 29.96,
-        "change": -2.12,
-        "quoteDate": "2026-12-04",
-        "marketCap": 14239.97,
+        "price": 30.24,
+        "change": 0.93,
+        "quoteDate": "2026-12-07",
+        "marketCap": 14373.06,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.29205,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-10",
@@ -1841,64 +1600,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:38.365Z"
+          "fetchedAt": "2026-12-07T09:45:42.591Z"
         },
         "dividendAmount": 1.29205,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 29.96,
-            "mid": 30.448000000000008,
-            "upper": 31.31433942539862,
-            "lower": 29.581660574601393,
-            "position": 0.21835519330343792,
+            "label": "中下偏上",
+            "close": 30.24,
+            "mid": 30.406500000000005,
+            "upper": 31.228041843121826,
+            "lower": 29.584958156878184,
+            "position": 0.3986661474433767,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 29.96,
-            "mid": 32.19520000000001,
-            "upper": 35.19490955927404,
-            "lower": 29.195490440725976,
-            "position": 0.12743059689069466,
+            "close": 30.24,
+            "mid": 32.152350000000006,
+            "upper": 35.23687033710268,
+            "lower": 29.06782966289733,
+            "position": 0.19000852790675718,
             "samples": 20
           },
           "month": {
             "label": "中",
-            "close": 29.96,
-            "mid": 30.00065,
-            "upper": 40.03188326964337,
-            "lower": 19.96941673035663,
-            "position": 0.4979738283964038,
+            "close": 30.24,
+            "mid": 30.01465,
+            "upper": 40.04639880616535,
+            "lower": 19.98290119383465,
+            "position": 0.5112318402481082,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:38.366Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:42.592Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "600941": {
         "code": "600941",
         "name": "中国移动",
-        "price": 103.51,
-        "change": 0.17,
-        "quoteDate": "2026-12-04",
-        "marketCap": 22469.66,
+        "price": 105.3,
+        "change": 1.73,
+        "quoteDate": "2026-12-07",
+        "marketCap": 22858.23,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 4.7112,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-05",
@@ -1923,64 +1680,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:35.227Z"
+          "fetchedAt": "2026-12-07T09:45:41.893Z"
         },
         "dividendAmount": 4.7112,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏上",
-            "close": 103.51,
-            "mid": 104.67999999999999,
-            "upper": 110.63010588141084,
-            "lower": 98.72989411858914,
-            "position": 0.4016824218493936,
+            "label": "中上偏下",
+            "close": 105.3,
+            "mid": 104.7935,
+            "upper": 110.6998195816007,
+            "lower": 98.88718041839928,
+            "position": 0.5428778017344206,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 103.51,
-            "mid": 98.27650000000003,
-            "upper": 107.33566833931242,
-            "lower": 89.21733166068763,
-            "position": 0.7888510183263252,
+            "close": 105.3,
+            "mid": 98.9325,
+            "upper": 108.03083144043457,
+            "lower": 89.83416855956544,
+            "position": 0.8499267993085918,
             "samples": 20
           },
           "month": {
-            "label": "中上偏下",
-            "close": 103.51,
-            "mid": 97.62119999999999,
-            "upper": 109.79229669010971,
-            "lower": 85.45010330989027,
-            "position": 0.7419173945428138,
+            "label": "中上偏上",
+            "close": 105.3,
+            "mid": 97.71069999999999,
+            "upper": 110.07843036737135,
+            "lower": 85.34296963262862,
+            "position": 0.8068186229230124,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:35.227Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:41.893Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601006": {
         "code": "601006",
         "name": "大秦铁路",
-        "price": 4.71,
-        "change": 0.43,
-        "quoteDate": "2026-12-04",
-        "marketCap": 930.68,
+        "price": 4.77,
+        "change": 1.27,
+        "quoteDate": "2026-12-07",
+        "marketCap": 942.54,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.22177,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-10",
@@ -2005,64 +1760,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:45.313Z"
+          "fetchedAt": "2026-12-07T09:45:44.528Z"
         },
         "dividendAmount": 0.22177,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 4.71,
-            "mid": 4.8705,
-            "upper": 5.0702473404078265,
-            "lower": 4.670752659592173,
-            "position": 0.09824246051961205,
+            "label": "中下偏上",
+            "close": 4.77,
+            "mid": 4.8629999999999995,
+            "upper": 5.06598768435548,
+            "lower": 4.6600123156445195,
+            "position": 0.27092206284511655,
             "samples": 20
           },
           "week": {
-            "label": "中下偏上",
-            "close": 4.71,
-            "mid": 4.769499999999999,
-            "upper": 5.015546743526508,
-            "lower": 4.5234532564734895,
-            "position": 0.3790880156607552,
+            "label": "中",
+            "close": 4.77,
+            "mid": 4.768999999999999,
+            "upper": 5.014999999999999,
+            "lower": 4.523,
+            "position": 0.502032520325204,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 4.71,
-            "mid": 5.1891,
-            "upper": 6.320787218271904,
-            "lower": 4.057412781728096,
-            "position": 0.2883249045033885,
+            "close": 4.77,
+            "mid": 5.1921,
+            "upper": 6.318999090424693,
+            "lower": 4.0652009095753066,
+            "position": 0.31271615019188453,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:45.314Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:44.528Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601166": {
         "code": "601166",
         "name": "兴业银行",
-        "price": 19.5,
-        "change": -0.26,
-        "quoteDate": "2026-12-04",
-        "marketCap": 4126.76,
+        "price": 19.55,
+        "change": 0.26,
+        "quoteDate": "2026-12-07",
+        "marketCap": 4137.34,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.066,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-02-06",
@@ -2087,64 +1840,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:24.841Z"
+          "fetchedAt": "2026-12-07T09:45:40.087Z"
         },
         "dividendAmount": 1.066,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中下偏下",
-            "close": 19.5,
-            "mid": 19.9145,
-            "upper": 20.56135315180495,
-            "lower": 19.26764684819505,
-            "position": 0.1796027051554147,
+            "close": 19.55,
+            "mid": 19.907500000000002,
+            "upper": 20.56682920457083,
+            "lower": 19.248170795429175,
+            "position": 0.22889112334049674,
             "samples": 20
           },
           "week": {
             "label": "中上偏下",
-            "close": 19.5,
-            "mid": 18.66,
-            "upper": 20.34949696655543,
-            "lower": 16.97050303344457,
-            "position": 0.7485947050004484,
+            "close": 19.55,
+            "mid": 18.721,
+            "upper": 20.44615390617765,
+            "lower": 16.99584609382235,
+            "position": 0.7402684180905288,
             "samples": 20
           },
           "month": {
             "label": "中上偏下",
-            "close": 19.5,
-            "mid": 19.133099999999995,
-            "upper": 22.104737117819063,
-            "lower": 16.161462882180928,
-            "position": 0.5617336480621965,
+            "close": 19.55,
+            "mid": 19.135599999999997,
+            "upper": 22.108551422408375,
+            "lower": 16.162648577591618,
+            "position": 0.5696950506618604,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:24.842Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:40.087Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601186": {
         "code": "601186",
         "name": "中国铁建",
-        "price": 5.67,
-        "change": -0.7,
-        "quoteDate": "2026-12-04",
-        "marketCap": 769.96,
+        "price": 5.73,
+        "change": 1.06,
+        "quoteDate": "2026-12-07",
+        "marketCap": 778.11,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-28",
@@ -2159,64 +1910,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:18.394Z"
+          "fetchedAt": "2026-12-07T09:45:38.856Z"
         },
         "dividendAmount": 0.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 5.67,
-            "mid": 5.8155,
-            "upper": 5.99521922546016,
-            "lower": 5.63578077453984,
-            "position": 0.09520190556281284,
+            "label": "中下偏上",
+            "close": 5.73,
+            "mid": 5.802999999999999,
+            "upper": 5.969505255172321,
+            "lower": 5.636494744827677,
+            "position": 0.2807876996901741,
             "samples": 20
           },
           "week": {
-            "label": "下",
-            "close": 5.67,
-            "mid": 6.0329999999999995,
-            "upper": 6.347712567273694,
-            "lower": 5.718287432726305,
-            "position": -0.07671672145890321,
+            "label": "中下偏下",
+            "close": 5.73,
+            "mid": 6.0095,
+            "upper": 6.340587601700819,
+            "lower": 5.678412398299181,
+            "position": 0.07790627229139734,
             "samples": 20
           },
           "month": {
             "label": "中下偏下",
-            "close": 5.67,
-            "mid": 6.7654999999999985,
-            "upper": 8.233920580079152,
-            "lower": 5.297079419920844,
-            "position": 0.12698016669687848,
+            "close": 5.73,
+            "mid": 6.768499999999999,
+            "upper": 8.228174963818999,
+            "lower": 5.308825036180998,
+            "position": 0.14427011980703802,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:18.395Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:38.856Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601225": {
         "code": "601225",
         "name": "陕西煤业",
-        "price": 27.23,
-        "change": 0.04,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2639.95,
+        "price": 28.14,
+        "change": 3.34,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2728.17,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.967,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-26",
@@ -2241,64 +1990,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:43.197Z"
+          "fetchedAt": "2026-12-07T09:45:43.667Z"
         },
         "dividendAmount": 0.967,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中",
-            "close": 27.23,
-            "mid": 27.271499999999996,
-            "upper": 28.369648897008048,
-            "lower": 26.173351102991944,
-            "position": 0.48110456600509094,
+            "label": "中上偏上",
+            "close": 28.14,
+            "mid": 27.351499999999998,
+            "upper": 28.45792261365176,
+            "lower": 26.245077386348235,
+            "position": 0.8563285810823894,
             "samples": 20
           },
           "week": {
-            "label": "中上偏下",
-            "close": 27.23,
-            "mid": 26.3048,
-            "upper": 28.43957920169745,
-            "lower": 24.170020798302552,
-            "position": 0.7166968835147768,
+            "label": "中上偏上",
+            "close": 28.14,
+            "mid": 26.479699999999998,
+            "upper": 28.614069518148156,
+            "lower": 24.34533048185184,
+            "position": 0.888943897924603,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 27.23,
-            "mid": 22.896750000000004,
-            "upper": 29.36201623968418,
-            "lower": 16.431483760315828,
-            "position": 0.8351176764695519,
+            "close": 28.14,
+            "mid": 22.94225,
+            "upper": 29.540303466743055,
+            "lower": 16.344196533256948,
+            "position": 0.893885107645674,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:43.197Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:43.668Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601288": {
         "code": "601288",
         "name": "农业银行",
-        "price": 7.76,
-        "change": 1.7,
-        "quoteDate": "2026-12-04",
-        "marketCap": 27158.68,
+        "price": 7.65,
+        "change": -1.42,
+        "quoteDate": "2026-12-07",
+        "marketCap": 26773.7,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3792,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-15",
@@ -2333,64 +2080,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:31.012Z"
+          "fetchedAt": "2026-12-07T09:45:40.959Z"
         },
         "dividendAmount": 0.3792,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 7.76,
-            "mid": 7.6469999999999985,
-            "upper": 8.086003416843193,
-            "lower": 7.207996583156803,
-            "position": 0.6287005928251849,
+            "label": "中",
+            "close": 7.65,
+            "mid": 7.659999999999998,
+            "upper": 8.082894785969275,
+            "lower": 7.237105214030722,
+            "position": 0.48817672819365937,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 7.76,
-            "mid": 6.9945,
-            "upper": 7.895509988845851,
-            "lower": 6.09349001115415,
-            "position": 0.9248010618509164,
+            "close": 7.65,
+            "mid": 7.050500000000001,
+            "upper": 7.968137728082277,
+            "lower": 6.132862271917726,
+            "position": 0.8266539624808494,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 7.76,
-            "mid": 6.65375,
-            "upper": 8.172759792595162,
-            "lower": 5.134740207404837,
-            "position": 0.864135243035537,
+            "close": 7.65,
+            "mid": 6.64825,
+            "upper": 8.151917100790598,
+            "lower": 5.144582899209403,
+            "position": 0.8331023201456293,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:31.013Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:40.960Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601298": {
         "code": "601298",
         "name": "青岛港",
-        "price": 10.35,
-        "change": 1.17,
-        "quoteDate": "2026-12-04",
-        "marketCap": 671.83,
+        "price": 10.5,
+        "change": 1.45,
+        "quoteDate": "2026-12-07",
+        "marketCap": 681.57,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.4853,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-24",
@@ -2425,64 +2170,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:06.240Z"
+          "fetchedAt": "2026-12-07T09:45:36.037Z"
         },
         "dividendAmount": 0.4853,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏上",
-            "close": 10.35,
-            "mid": 9.9865,
-            "upper": 10.389254267513083,
-            "lower": 9.583745732486916,
-            "position": 0.9512677199481093,
+            "label": "上",
+            "close": 10.5,
+            "mid": 10.0245,
+            "upper": 10.468368223688067,
+            "lower": 9.580631776311932,
+            "position": 1.0356319450501625,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 10.35,
-            "mid": 9.41915,
-            "upper": 10.634989508323365,
-            "lower": 8.203310491676636,
-            "position": 0.8828013457481885,
+            "close": 10.5,
+            "mid": 9.529599999999999,
+            "upper": 10.71643265880241,
+            "lower": 8.342767341197588,
+            "position": 0.908819218447863,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 10.35,
-            "mid": 8.679499999999997,
-            "upper": 10.294933749802198,
-            "lower": 7.064066250197796,
-            "position": 1.017043797124006,
+            "close": 10.5,
+            "mid": 8.686999999999998,
+            "upper": 10.334462048121289,
+            "lower": 7.039537951878707,
+            "position": 1.050240292960765,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:06.241Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:36.038Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601318": {
         "code": "601318",
         "name": "中国平安",
-        "price": 55.13,
-        "change": -0.7,
-        "quoteDate": "2026-12-04",
-        "marketCap": 9982.74,
+        "price": 55.61,
+        "change": 0.87,
+        "quoteDate": "2026-12-07",
+        "marketCap": 10069.66,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 2.73,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-10",
@@ -2507,64 +2250,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:48.046Z"
+          "fetchedAt": "2026-12-07T09:45:32.390Z"
         },
         "dividendAmount": 2.73,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 55.13,
-            "mid": 54.71600000000001,
-            "upper": 56.2406166731346,
-            "lower": 53.19138332686541,
-            "position": 0.6357718327810278,
+            "label": "中上偏上",
+            "close": 55.61,
+            "mid": 54.76649999999999,
+            "upper": 56.33857219935981,
+            "lower": 53.19442780064018,
+            "position": 0.7682764825761497,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 55.13,
-            "mid": 53.626999999999995,
-            "upper": 56.60598036247303,
-            "lower": 50.64801963752696,
-            "position": 0.7522675239712344,
+            "close": 55.61,
+            "mid": 53.7555,
+            "upper": 56.84189255442337,
+            "lower": 50.66910744557663,
+            "position": 0.800431647513885,
             "samples": 20
           },
           "month": {
-            "label": "中",
-            "close": 55.13,
-            "mid": 54.892250000000004,
-            "upper": 63.811834337288374,
-            "lower": 45.972665662711634,
-            "position": 0.5133274147656233,
+            "label": "中上偏下",
+            "close": 55.61,
+            "mid": 54.91624999999999,
+            "upper": 63.84084571913483,
+            "lower": 45.99165428086515,
+            "position": 0.5388673068132693,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 651,
+        "historyCount": 650,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:48.047Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:32.391Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601328": {
         "code": "601328",
         "name": "交通银行",
-        "price": 8.96,
-        "change": 0.67,
-        "quoteDate": "2026-12-04",
-        "marketCap": 7917.4,
+        "price": 8.98,
+        "change": 0.22,
+        "quoteDate": "2026-12-07",
+        "marketCap": 7935.07,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3247,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-25",
@@ -2589,64 +2330,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:33.739Z"
+          "fetchedAt": "2026-12-07T09:45:41.685Z"
         },
         "dividendAmount": 0.3247,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏下",
-            "close": 8.96,
-            "mid": 8.7985,
-            "upper": 9.272895404699499,
-            "lower": 8.324104595300502,
-            "position": 0.6702166572442887,
+            "close": 8.98,
+            "mid": 8.825000000000001,
+            "upper": 9.277260986599552,
+            "lower": 8.37273901340045,
+            "position": 0.6713612323333585,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 8.96,
-            "mid": 7.8145,
-            "upper": 9.22104861273971,
-            "lower": 6.40795138726029,
-            "position": 0.9072024207427741,
+            "close": 8.98,
+            "mid": 7.911499999999999,
+            "upper": 9.358030677172108,
+            "lower": 6.464969322827891,
+            "position": 0.8693319529485757,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 8.96,
-            "mid": 7.21995,
-            "upper": 8.773579489292734,
-            "lower": 5.666320510707266,
-            "position": 1.0599951635805174,
+            "close": 8.98,
+            "mid": 7.220949999999999,
+            "upper": 8.779077398513998,
+            "lower": 5.662822601486001,
+            "position": 1.0644756653652405,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:33.739Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:41.686Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601336": {
         "code": "601336",
         "name": "新华保险",
-        "price": 51.97,
-        "change": -1.89,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1621.23,
+        "price": 52.19,
+        "change": 0.42,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1628.09,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 2.73,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-12",
@@ -2671,64 +2410,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:48.246Z"
+          "fetchedAt": "2026-12-07T09:45:32.579Z"
         },
         "dividendAmount": 2.73,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中",
-            "close": 51.97,
-            "mid": 51.976,
-            "upper": 54.3547509327376,
-            "lower": 49.597249067262396,
-            "position": 0.4987388339154333,
+            "label": "中上偏下",
+            "close": 52.19,
+            "mid": 51.986000000000004,
+            "upper": 54.36658312184221,
+            "lower": 49.6054168781578,
+            "position": 0.542846645035887,
             "samples": 20
           },
           "week": {
-            "label": "中下偏下",
-            "close": 51.97,
-            "mid": 56.079499999999996,
-            "upper": 63.97281989722955,
-            "lower": 48.18618010277044,
-            "position": 0.2396849454028605,
+            "label": "中下偏上",
+            "close": 52.19,
+            "mid": 55.636,
+            "upper": 63.354956924351896,
+            "lower": 47.91704307564811,
+            "position": 0.2767833119311427,
             "samples": 20
           },
           "month": {
             "label": "中下偏下",
-            "close": 51.97,
-            "mid": 60.390499999999996,
-            "upper": 75.99098778083557,
-            "lower": 44.790012219164424,
-            "position": 0.23012061807630896,
+            "close": 52.19,
+            "mid": 60.4015,
+            "upper": 75.97851547152085,
+            "lower": 44.82448452847915,
+            "position": 0.23642255106528837,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:48.247Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:32.580Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601390": {
         "code": "601390",
         "name": "中国中铁",
-        "price": 4.17,
-        "change": -0.71,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1022.96,
+        "price": 4.2,
+        "change": 0.72,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1030.32,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.23174,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-23",
@@ -2763,64 +2500,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:19.311Z"
+          "fetchedAt": "2026-12-07T09:45:39.115Z"
         },
         "dividendAmount": 0.23174,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 4.17,
-            "mid": 4.2515,
-            "upper": 4.3700369140816475,
-            "lower": 4.132963085918353,
-            "position": 0.15622523316296452,
+            "label": "中下偏上",
+            "close": 4.2,
+            "mid": 4.242,
+            "upper": 4.343901913622855,
+            "lower": 4.140098086377145,
+            "position": 0.2939194736055491,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 4.17,
-            "mid": 4.302000000000001,
-            "upper": 4.480325545001271,
-            "lower": 4.123674454998731,
-            "position": 0.12989037829924646,
+            "close": 4.2,
+            "mid": 4.2935,
+            "upper": 4.474240144959552,
+            "lower": 4.112759855040448,
+            "position": 0.24134136049043192,
             "samples": 20
           },
           "month": {
             "label": "中下偏下",
-            "close": 4.17,
-            "mid": 4.937400000000001,
-            "upper": 6.085820898451436,
-            "lower": 3.7889791015485663,
-            "position": 0.16588904771987936,
+            "close": 4.2,
+            "mid": 4.938900000000001,
+            "upper": 6.083379252760837,
+            "lower": 3.794420747239166,
+            "position": 0.17718942994486472,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:19.311Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:39.116Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601398": {
         "code": "601398",
         "name": "工商银行",
-        "price": 9.16,
-        "change": 0.88,
-        "quoteDate": "2026-12-04",
-        "marketCap": 32646.81,
+        "price": 9.05,
+        "change": -1.2,
+        "quoteDate": "2026-12-07",
+        "marketCap": 32254.77,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.4614,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-15",
@@ -2855,64 +2590,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:32.881Z"
+          "fetchedAt": "2026-12-07T09:45:41.201Z"
         },
         "dividendAmount": 0.4614,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 9.16,
-            "mid": 9.013000000000002,
-            "upper": 9.47095632979576,
-            "lower": 8.555043670204244,
-            "position": 0.660495652571893,
+            "label": "中",
+            "close": 9.05,
+            "mid": 9.035,
+            "upper": 9.454022672417615,
+            "lower": 8.615977327582385,
+            "position": 0.5178987928188418,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 9.16,
-            "mid": 8.19685,
-            "upper": 9.346793872543351,
-            "lower": 7.046906127456648,
-            "position": 0.9187813088084831,
+            "close": 9.05,
+            "mid": 8.269400000000001,
+            "upper": 9.44217660276798,
+            "lower": 7.0966233972320225,
+            "position": 0.8327999544660226,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 9.16,
-            "mid": 7.482899999999999,
-            "upper": 8.994526527949281,
-            "lower": 5.971273472050718,
-            "position": 1.054733582995267,
+            "close": 9.05,
+            "mid": 7.4774,
+            "upper": 8.965190764859091,
+            "lower": 5.989609235140909,
+            "position": 1.0285017346336807,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 650,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:32.881Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:41.201Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601601": {
         "code": "601601",
         "name": "中国太保",
-        "price": 33.03,
-        "change": -0.87,
-        "quoteDate": "2026-12-04",
-        "marketCap": 3177.6,
+        "price": 33.6,
+        "change": 1.73,
+        "quoteDate": "2026-12-07",
+        "marketCap": 3232.43,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.57,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-17",
@@ -2937,64 +2670,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:47.900Z"
+          "fetchedAt": "2026-12-07T09:45:32.388Z"
         },
         "dividendAmount": 1.57,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 33.03,
-            "mid": 32.43500000000001,
-            "upper": 34.06272847858604,
-            "lower": 30.807271521413977,
-            "position": 0.6827700405281525,
+            "label": "中上偏上",
+            "close": 33.6,
+            "mid": 32.52900000000001,
+            "upper": 34.19733929402866,
+            "lower": 30.860660705971366,
+            "position": 0.8209778741750355,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 33.03,
-            "mid": 31.273999999999994,
-            "upper": 33.89013761105947,
-            "lower": 28.657862388940515,
-            "position": 0.8356092570544991,
+            "close": 33.6,
+            "mid": 31.377499999999998,
+            "upper": 34.18290104084959,
+            "lower": 28.572098959150402,
+            "position": 0.8961109245412797,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 33.03,
-            "mid": 34.294,
-            "upper": 42.01279627921348,
-            "lower": 26.575203720786508,
-            "position": 0.41812194840509576,
+            "close": 33.6,
+            "mid": 34.3225,
+            "upper": 42.026612862620844,
+            "lower": 26.61838713737915,
+            "position": 0.4531094616029412,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:47.901Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:32.389Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601628": {
         "code": "601628",
         "name": "中国人寿",
-        "price": 35.71,
-        "change": -1,
-        "quoteDate": "2026-12-04",
-        "marketCap": 10093.33,
+        "price": 35.8,
+        "change": 0.25,
+        "quoteDate": "2026-12-07",
+        "marketCap": 10118.76,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.976,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-09",
@@ -3019,64 +2750,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:47.852Z"
+          "fetchedAt": "2026-12-07T09:45:32.353Z"
         },
         "dividendAmount": 0.976,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏下",
-            "close": 35.71,
-            "mid": 35.522000000000006,
-            "upper": 37.333569485280655,
-            "lower": 33.710430514719356,
-            "position": 0.5518887079760206,
+            "close": 35.8,
+            "mid": 35.5525,
+            "upper": 37.361221924453844,
+            "lower": 33.74377807554616,
+            "position": 0.5684184773385577,
             "samples": 20
           },
           "week": {
             "label": "中下偏上",
-            "close": 35.71,
-            "mid": 36.6108,
-            "upper": 39.79935262462453,
-            "lower": 33.42224737537546,
-            "position": 0.35874468668898485,
+            "close": 35.8,
+            "mid": 36.4032,
+            "upper": 39.212689747267284,
+            "lower": 33.59371025273271,
+            "position": 0.39264954595639345,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 35.71,
-            "mid": 38.90010000000001,
-            "upper": 46.72449410817222,
-            "lower": 31.0757058918278,
-            "position": 0.29614395978162067,
+            "close": 35.8,
+            "mid": 38.9046,
+            "upper": 46.721750283831064,
+            "lower": 31.087449716168944,
+            "position": 0.3014237997687252,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:47.853Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:32.355Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601668": {
         "code": "601668",
         "name": "中国建筑",
-        "price": 4.62,
-        "change": 0.65,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1909,
+        "price": 4.68,
+        "change": 1.3,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1933.79,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.2718,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-16",
@@ -3091,64 +2820,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:17.720Z"
+          "fetchedAt": "2026-12-07T09:45:38.376Z"
         },
         "dividendAmount": 0.2718,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏上",
-            "close": 4.62,
-            "mid": 4.6395,
-            "upper": 4.753425414197184,
-            "lower": 4.525574585802816,
-            "position": 0.41441769100681564,
+            "label": "中上偏下",
+            "close": 4.68,
+            "mid": 4.640000000000001,
+            "upper": 4.754542568506212,
+            "lower": 4.525457431493789,
+            "position": 0.6746075739423903,
             "samples": 20
           },
           "week": {
-            "label": "中上偏下",
-            "close": 4.62,
-            "mid": 4.5055000000000005,
-            "upper": 4.806994610233749,
-            "lower": 4.204005389766252,
-            "position": 0.6898873082859222,
+            "label": "中上偏上",
+            "close": 4.68,
+            "mid": 4.5045,
+            "upper": 4.8035300988195,
+            "lower": 4.2054699011805,
+            "position": 0.7934487208692901,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 4.62,
-            "mid": 4.795500000000001,
-            "upper": 5.4871474535484115,
-            "lower": 4.103852546451591,
-            "position": 0.37312900589771514,
+            "close": 4.68,
+            "mid": 4.7985000000000015,
+            "upper": 5.487592301509748,
+            "lower": 4.109407698490255,
+            "position": 0.4140173241375809,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:17.721Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:38.377Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601669": {
         "code": "601669",
         "name": "中国电建",
-        "price": 4.35,
-        "change": -0.68,
-        "quoteDate": "2026-12-04",
-        "marketCap": 749.34,
+        "price": 4.36,
+        "change": 0.23,
+        "quoteDate": "2026-12-07",
+        "marketCap": 751.06,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.10552,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-10",
@@ -3163,64 +2890,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:21.670Z"
+          "fetchedAt": "2026-12-07T09:45:39.358Z"
         },
         "dividendAmount": 0.10552,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 4.35,
-            "mid": 4.398,
-            "upper": 4.468880180586678,
-            "lower": 4.327119819413322,
-            "position": 0.16140041121014181,
+            "label": "中下偏上",
+            "close": 4.36,
+            "mid": 4.393,
+            "upper": 4.4596633332499955,
+            "lower": 4.326336666750004,
+            "position": 0.25248762407180125,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 4.35,
-            "mid": 4.570499999999999,
-            "upper": 4.854997803154962,
-            "lower": 4.286002196845036,
-            "position": 0.1124750392538261,
+            "close": 4.36,
+            "mid": 4.550999999999999,
+            "upper": 4.837069921522692,
+            "lower": 4.264930078477306,
+            "position": 0.16616553221788571,
             "samples": 20
           },
           "month": {
             "label": "中下偏下",
-            "close": 4.35,
-            "mid": 5.1232999999999995,
-            "upper": 6.338193427424809,
-            "lower": 3.90840657257519,
-            "position": 0.1817416315935004,
+            "close": 4.36,
+            "mid": 5.1238,
+            "upper": 6.337427554070852,
+            "lower": 3.910172445929148,
+            "position": 0.185323558517604,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:21.670Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:39.358Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601728": {
         "code": "601728",
         "name": "中国电信",
-        "price": 6.96,
-        "change": 1.02,
-        "quoteDate": "2026-12-04",
-        "marketCap": 6368.9,
+        "price": 6.85,
+        "change": -1.58,
+        "quoteDate": "2026-12-07",
+        "marketCap": 6268.24,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.2514,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-10",
@@ -3245,64 +2970,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:36.043Z"
+          "fetchedAt": "2026-12-07T09:45:41.877Z"
         },
         "dividendAmount": 0.2514,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 6.96,
-            "mid": 6.9395,
-            "upper": 7.3205236213150044,
-            "lower": 6.558476378684995,
-            "position": 0.526901219311876,
+            "label": "中下偏上",
+            "close": 6.85,
+            "mid": 6.9425,
+            "upper": 7.319693584250846,
+            "lower": 6.565306415749154,
+            "position": 0.3773839165587653,
             "samples": 20
           },
           "week": {
-            "label": "中上偏上",
-            "close": 6.96,
-            "mid": 6.509650000000001,
-            "upper": 7.29176821996422,
-            "lower": 5.727531780035781,
-            "position": 0.7879040460281068,
+            "label": "中上偏下",
+            "close": 6.85,
+            "mid": 6.552199999999999,
+            "upper": 7.310805193760231,
+            "lower": 5.793594806239767,
+            "position": 0.6962812820486202,
             "samples": 20
           },
           "month": {
             "label": "中上偏下",
-            "close": 6.96,
-            "mid": 6.366199999999999,
-            "upper": 7.70814598997128,
-            "lower": 5.024254010028718,
-            "position": 0.7212458640055658,
+            "close": 6.85,
+            "mid": 6.3607,
+            "upper": 7.6937381990025635,
+            "lower": 5.027661800997436,
+            "position": 0.68352812408756,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:36.043Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:41.878Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601800": {
         "code": "601800",
         "name": "中国交建",
-        "price": 5.72,
-        "change": -1.89,
-        "quoteDate": "2026-12-04",
-        "marketCap": 923.3,
+        "price": 5.87,
+        "change": 2.62,
+        "quoteDate": "2026-12-07",
+        "marketCap": 947.51,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.19573,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-09",
@@ -3327,64 +3050,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:21.791Z"
+          "fetchedAt": "2026-12-07T09:45:39.721Z"
         },
         "dividendAmount": 0.19573,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 5.72,
-            "mid": 5.953000000000001,
-            "upper": 6.196236510417331,
-            "lower": 5.709763489582671,
-            "position": 0.021042298295937536,
+            "label": "中下偏上",
+            "close": 5.87,
+            "mid": 5.934,
+            "upper": 6.137607465481991,
+            "lower": 5.73039253451801,
+            "position": 0.34283483945813137,
             "samples": 20
           },
           "week": {
-            "label": "中下偏下",
-            "close": 5.72,
-            "mid": 5.996,
-            "upper": 6.280703354388388,
-            "lower": 5.711296645611613,
-            "position": 0.01528495230954286,
+            "label": "中下偏上",
+            "close": 5.87,
+            "mid": 5.984500000000001,
+            "upper": 6.27005034582364,
+            "lower": 5.698949654176361,
+            "position": 0.29950996089719767,
             "samples": 20
           },
           "month": {
             "label": "中下偏下",
-            "close": 5.72,
-            "mid": 7.349199999999999,
-            "upper": 9.737264873490666,
-            "lower": 4.961135126509331,
-            "position": 0.15888698877376511,
+            "close": 5.87,
+            "mid": 7.356699999999999,
+            "upper": 9.725112303632962,
+            "lower": 4.988287696367036,
+            "position": 0.18613995170530176,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:21.792Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:39.721Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601838": {
         "code": "601838",
         "name": "成都银行",
-        "price": 21.28,
-        "change": 1.53,
-        "quoteDate": "2026-12-04",
-        "marketCap": 901.94,
+        "price": 21.47,
+        "change": 0.89,
+        "quoteDate": "2026-12-07",
+        "marketCap": 909.99,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.41,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-13",
@@ -3409,64 +3130,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:27.603Z"
+          "fetchedAt": "2026-12-07T09:45:40.809Z"
         },
         "dividendAmount": 1.41,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 21.28,
-            "mid": 20.823999999999995,
-            "upper": 21.443754790219483,
-            "lower": 20.204245209780506,
-            "position": 0.867887434834116,
+            "close": 21.47,
+            "mid": 20.886999999999993,
+            "upper": 21.500419921424136,
+            "lower": 20.27358007857585,
+            "position": 0.975204651526875,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 21.28,
-            "mid": 19.201900000000002,
-            "upper": 21.48275842611943,
-            "lower": 16.921041573880572,
-            "position": 0.955552167596742,
+            "close": 21.47,
+            "mid": 19.37735,
+            "upper": 21.785684135870685,
+            "lower": 16.969015864129315,
+            "position": 0.9344600628358081,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 21.28,
-            "mid": 17.240499999999997,
-            "upper": 21.111434228322665,
-            "lower": 13.36956577167733,
-            "position": 1.0217732673477093,
+            "close": 21.47,
+            "mid": 17.25,
+            "upper": 21.161264859351768,
+            "lower": 13.338735140648232,
+            "position": 1.0394674295592705,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:27.604Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:40.810Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601857": {
         "code": "601857",
         "name": "中国石油",
-        "price": 12.46,
-        "change": -0.95,
-        "quoteDate": "2026-12-04",
-        "marketCap": 22804.41,
+        "price": 12.66,
+        "change": 1.61,
+        "quoteDate": "2026-12-07",
+        "marketCap": 23170.46,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.51,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-26",
@@ -3491,64 +3210,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:40.119Z"
+          "fetchedAt": "2026-12-07T09:45:44.237Z"
         },
         "dividendAmount": 0.51,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中",
-            "close": 12.46,
-            "mid": 12.459500000000002,
-            "upper": 13.04831151483306,
-            "lower": 11.870688485166944,
-            "position": 0.5004245840879492,
+            "label": "中上偏下",
+            "close": 12.66,
+            "mid": 12.461500000000001,
+            "upper": 13.052745295964375,
+            "lower": 11.870254704035627,
+            "position": 0.6678660290025885,
             "samples": 20
           },
           "week": {
             "label": "中上偏下",
-            "close": 12.46,
-            "mid": 11.6625,
-            "upper": 13.707414423637331,
-            "lower": 9.617585576362668,
-            "position": 0.6949959349842796,
+            "close": 12.66,
+            "mid": 11.756999999999998,
+            "upper": 13.80288464972979,
+            "lower": 9.711115350270205,
+            "position": 0.7206869287863479,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 12.46,
-            "mid": 10.077000000000002,
-            "upper": 13.730727411835757,
-            "lower": 6.423272588164247,
-            "position": 0.8261053345524072,
+            "close": 12.66,
+            "mid": 10.087,
+            "upper": 13.767755900626934,
+            "lower": 6.406244099373065,
+            "position": 0.8495205970547718,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:40.119Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:44.237Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601872": {
         "code": "601872",
         "name": "招商轮船",
-        "price": 14.92,
-        "change": -7.1,
-        "quoteDate": "2026-12-04",
-        "marketCap": 1204.72,
+        "price": 15.59,
+        "change": 4.49,
+        "quoteDate": "2026-12-07",
+        "marketCap": 1258.82,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.38,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-10",
@@ -3573,64 +3290,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:12.229Z"
+          "fetchedAt": "2026-12-07T09:45:37.481Z"
         },
         "dividendAmount": 0.38,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 14.92,
-            "mid": 15.6895,
-            "upper": 16.52041455637749,
-            "lower": 14.85858544362251,
-            "position": 0.03695599981136213,
+            "label": "中下偏上",
+            "close": 15.59,
+            "mid": 15.641,
+            "upper": 16.36999657063665,
+            "lower": 14.912003429363347,
+            "position": 0.4650204115806336,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 14.92,
-            "mid": 17.9705,
-            "upper": 22.34925998428779,
-            "lower": 13.591740015712212,
-            "position": 0.15167079139459058,
+            "close": 15.59,
+            "mid": 17.9715,
+            "upper": 22.3480752592638,
+            "lower": 13.594924740736198,
+            "position": 0.22792653399948615,
             "samples": 20
           },
           "month": {
             "label": "中上偏下",
-            "close": 14.92,
-            "mid": 12.6887,
-            "upper": 22.477952087876787,
-            "lower": 2.8994479121232146,
-            "position": 0.6139668270859675,
+            "close": 15.59,
+            "mid": 12.722200000000003,
+            "upper": 22.546289567995604,
+            "lower": 2.898110432004401,
+            "position": 0.6459575454881114,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:12.230Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:37.481Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601919": {
         "code": "601919",
         "name": "中远海控",
-        "price": 17.92,
-        "change": 0.5,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2727.12,
+        "price": 18.15,
+        "change": 1.28,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2762.13,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.87,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-26",
@@ -3655,64 +3370,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:13.549Z"
+          "fetchedAt": "2026-12-07T09:45:36.945Z"
         },
         "dividendAmount": 0.87,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏上",
-            "close": 17.92,
-            "mid": 17.476499999999998,
-            "upper": 18.119159318768503,
-            "lower": 16.833840681231493,
-            "position": 0.84505062561752,
+            "close": 18.15,
+            "mid": 17.517499999999995,
+            "upper": 18.219436606824285,
+            "lower": 16.815563393175704,
+            "position": 0.9505392608469073,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 17.92,
-            "mid": 16.298000000000002,
-            "upper": 18.237078131484136,
-            "lower": 14.358921868515868,
-            "position": 0.918239980551622,
+            "close": 18.15,
+            "mid": 16.461000000000002,
+            "upper": 18.446758293448628,
+            "lower": 14.475241706551376,
+            "position": 0.9252783446938914,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 17.92,
-            "mid": 14.642,
-            "upper": 17.8167919616882,
-            "lower": 11.467208038311801,
-            "position": 1.0162542994245394,
+            "close": 18.15,
+            "mid": 14.653499999999998,
+            "upper": 17.876996703891596,
+            "lower": 11.4300032961084,
+            "position": 1.0423458314349783,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:13.550Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:36.946Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601928": {
         "code": "601928",
         "name": "凤凰传媒",
-        "price": 9.06,
-        "change": 0.33,
-        "quoteDate": "2026-12-04",
-        "marketCap": 230.57,
+        "price": 9.3,
+        "change": 2.65,
+        "quoteDate": "2026-12-07",
+        "marketCap": 236.68,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.5,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-08-21",
@@ -3737,64 +3450,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:52.032Z"
+          "fetchedAt": "2026-12-07T09:45:33.313Z"
         },
         "dividendAmount": 0.5,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏上",
-            "close": 9.06,
-            "mid": 9.149,
-            "upper": 9.508716555081914,
-            "lower": 8.789283444918084,
-            "position": 0.3762914873632499,
+            "label": "中上偏下",
+            "close": 9.3,
+            "mid": 9.145,
+            "upper": 9.496027064483638,
+            "lower": 8.793972935516361,
+            "position": 0.7207806971066556,
             "samples": 20
           },
           "week": {
-            "label": "中上偏下",
-            "close": 9.06,
-            "mid": 8.758999999999999,
-            "upper": 9.556694176987646,
-            "lower": 7.961305823012351,
-            "position": 0.6886687960645994,
+            "label": "中上偏上",
+            "close": 9.3,
+            "mid": 8.7695,
+            "upper": 9.589560363631849,
+            "lower": 7.949439636368152,
+            "position": 0.8234517991154606,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 9.06,
-            "mid": 9.369000000000003,
-            "upper": 10.791531546223144,
-            "lower": 7.946468453776863,
-            "position": 0.39139080928630154,
+            "close": 9.3,
+            "mid": 9.381000000000004,
+            "upper": 10.796936439251427,
+            "lower": 7.96506356074858,
+            "position": 0.4713970211675513,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:52.033Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:33.314Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601939": {
         "code": "601939",
         "name": "建设银行",
-        "price": 12.49,
-        "change": 3.14,
-        "quoteDate": "2026-12-04",
-        "marketCap": 32673.89,
+        "price": 12.25,
+        "change": -1.92,
+        "quoteDate": "2026-12-07",
+        "marketCap": 32046.05,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3887,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-11",
@@ -3819,64 +3530,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:32.110Z"
+          "fetchedAt": "2026-12-07T09:45:41.258Z"
         },
         "dividendAmount": 0.3887,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 12.49,
-            "mid": 12.311000000000002,
-            "upper": 12.749994305202245,
-            "lower": 11.872005694797759,
-            "position": 0.7038750820668777,
+            "label": "中下偏上",
+            "close": 12.25,
+            "mid": 12.316500000000001,
+            "upper": 12.749502309462665,
+            "lower": 11.883497690537338,
+            "position": 0.4232105712293719,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 12.49,
-            "mid": 11.243999999999998,
-            "upper": 12.780169261507336,
-            "lower": 9.70783073849266,
-            "position": 0.9055542677560765,
+            "close": 12.25,
+            "mid": 11.343499999999999,
+            "upper": 12.869596654868229,
+            "lower": 9.817403345131769,
+            "position": 0.7969995370569345,
             "samples": 20
           },
           "month": {
-            "label": "上",
-            "close": 12.49,
-            "mid": 9.7803,
-            "upper": 12.415345661843453,
-            "lower": 7.145254338156548,
-            "position": 1.0141656630922136,
+            "label": "中上偏上",
+            "close": 12.25,
+            "mid": 9.7683,
+            "upper": 12.355630369318924,
+            "lower": 7.180969630681076,
+            "position": 0.9795869962005027,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:32.111Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:41.258Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601985": {
         "code": "601985",
         "name": "中国核电",
-        "price": 9.8,
-        "change": 0.1,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2015.66,
+        "price": 9.94,
+        "change": 1.43,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2044.46,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.2,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-13",
@@ -3911,64 +3620,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:53.864Z"
+          "fetchedAt": "2026-12-07T09:45:33.317Z"
         },
         "dividendAmount": 0.2,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏上",
-            "close": 9.8,
-            "mid": 9.814499999999999,
-            "upper": 10.035450220638042,
-            "lower": 9.593549779361956,
-            "position": 0.46718717917971253,
+            "label": "中上偏上",
+            "close": 9.94,
+            "mid": 9.8215,
+            "upper": 10.048944498724415,
+            "lower": 9.594055501275585,
+            "position": 0.7605031132091279,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 9.8,
-            "mid": 9.233,
-            "upper": 10.059755102796471,
-            "lower": 8.40624489720353,
-            "position": 0.8429068644887358,
+            "close": 9.94,
+            "mid": 9.285999999999998,
+            "upper": 10.150485974437988,
+            "lower": 8.421514025562008,
+            "position": 0.878259462465642,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 9.8,
-            "mid": 8.923000000000002,
-            "upper": 9.767300894231436,
-            "lower": 8.078699105768568,
-            "position": 1.0193646044863724,
+            "close": 9.94,
+            "mid": 8.930000000000001,
+            "upper": 9.80503142800702,
+            "lower": 8.054968571992983,
+            "position": 1.0771221282305172,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:53.864Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:33.317Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "601991": {
         "code": "601991",
         "name": "大唐发电",
-        "price": 4.37,
-        "change": -2.89,
-        "quoteDate": "2026-12-04",
-        "marketCap": 808.74,
+        "price": 4.33,
+        "change": -0.92,
+        "quoteDate": "2026-12-07",
+        "marketCap": 801.34,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.216,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2025-12-12",
@@ -4003,64 +3710,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:00.435Z"
+          "fetchedAt": "2026-12-07T09:45:35.174Z"
         },
         "dividendAmount": 0.216,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中下偏下",
-            "close": 4.37,
-            "mid": 4.537,
-            "upper": 4.7776740534415785,
-            "lower": 4.296325946558421,
-            "position": 0.15305774010130768,
+            "close": 4.33,
+            "mid": 4.5175,
+            "upper": 4.758902154091467,
+            "lower": 4.2760978459085335,
+            "position": 0.11164389624925057,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 4.37,
-            "mid": 5.292150000000001,
-            "upper": 6.4902642307810225,
-            "lower": 4.09403576921898,
-            "position": 0.11516607669417542,
+            "close": 4.33,
+            "mid": 5.2022,
+            "upper": 6.405610420430204,
+            "lower": 3.998789579569797,
+            "position": 0.13761324266736852,
             "samples": 20
           },
           "month": {
             "label": "中",
-            "close": 4.37,
-            "mid": 4.317400000000001,
-            "upper": 7.178324913380287,
-            "lower": 1.4564750866197147,
-            "position": 0.5091928312683066,
+            "close": 4.33,
+            "mid": 4.3154,
+            "upper": 7.176230956208353,
+            "lower": 1.4545690437916479,
+            "position": 0.5025517061692016,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:00.436Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:35.175Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "003816": {
         "code": "003816",
         "name": "中国广核",
-        "price": 4.71,
-        "change": 0.43,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2403.96,
+        "price": 4.87,
+        "change": 3.4,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2499.46,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.086,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-10",
@@ -4075,64 +3780,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:19:56.148Z"
+          "fetchedAt": "2026-12-07T09:45:33.978Z"
         },
         "dividendAmount": 0.086,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 4.71,
-            "mid": 4.6765,
-            "upper": 4.797541315260534,
-            "lower": 4.555458684739466,
-            "position": 0.6383825015776364,
+            "label": "上",
+            "close": 4.87,
+            "mid": 4.681500000000001,
+            "upper": 4.82394648117802,
+            "lower": 4.539053518821981,
+            "position": 1.161652005866067,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 4.71,
-            "mid": 4.3635,
-            "upper": 4.975750765618141,
-            "lower": 3.7512492343818593,
-            "position": 0.7829722880380283,
+            "close": 4.87,
+            "mid": 4.404,
+            "upper": 5.037384559331849,
+            "lower": 3.7706154406681516,
+            "position": 0.867864982761483,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 4.71,
-            "mid": 4.0393,
-            "upper": 4.905796878240193,
-            "lower": 3.1728031217598067,
-            "position": 0.8870181283065638,
+            "close": 4.87,
+            "mid": 4.047300000000001,
+            "upper": 4.9409473801226085,
+            "lower": 3.153652619877393,
+            "position": 0.9603046001696584,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:19:56.148Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:33.979Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "000708": {
         "code": "000708",
         "name": "中信特钢",
-        "price": 12.38,
-        "change": -0.16,
-        "quoteDate": "2026-12-04",
-        "marketCap": 624.84,
+        "price": 12.66,
+        "change": 2.26,
+        "quoteDate": "2026-12-07",
+        "marketCap": 638.97,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.6457954,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-05-21",
@@ -4157,64 +3860,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:02.940Z"
+          "fetchedAt": "2026-12-07T09:45:35.620Z"
         },
         "dividendAmount": 0.6457954,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 12.38,
-            "mid": 12.656000000000002,
-            "upper": 13.152966799695918,
-            "lower": 12.159033200304087,
-            "position": 0.2223154543031035,
+            "label": "中",
+            "close": 12.66,
+            "mid": 12.662500000000001,
+            "upper": 13.156093962685931,
+            "lower": 12.168906037314072,
+            "position": 0.49746755411431964,
             "samples": 20
           },
           "week": {
-            "label": "中下偏下",
-            "close": 12.38,
-            "mid": 13.138499999999999,
-            "upper": 14.417222409282013,
-            "lower": 11.859777590717984,
-            "position": 0.20341491065841044,
+            "label": "中下偏上",
+            "close": 12.66,
+            "mid": 13.0685,
+            "upper": 14.289766146259693,
+            "lower": 11.847233853740308,
+            "position": 0.33275553766429555,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 12.38,
-            "mid": 13.563399999999998,
-            "upper": 16.992969092466282,
-            "lower": 10.133830907533715,
-            "position": 0.3274710367259306,
+            "close": 12.66,
+            "mid": 13.5774,
+            "upper": 16.989774446041935,
+            "lower": 10.165025553958065,
+            "position": 0.3655774718592055,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:02.940Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:35.621Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "001872": {
         "code": "001872",
         "name": "招商港口",
-        "price": 26.82,
-        "change": -1.97,
-        "quoteDate": "2026-12-04",
-        "marketCap": 665.71,
+        "price": 27.68,
+        "change": 3.21,
+        "quoteDate": "2026-12-07",
+        "marketCap": 687.06,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.999,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-07-15",
@@ -4239,64 +3940,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:07.387Z"
+          "fetchedAt": "2026-12-07T09:45:36.505Z"
         },
         "dividendAmount": 0.999,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中",
-            "close": 26.82,
-            "mid": 26.788000000000004,
-            "upper": 28.581550668367083,
-            "lower": 24.994449331632925,
-            "position": 0.5089208519626408,
+            "label": "中上偏下",
+            "close": 27.68,
+            "mid": 26.889,
+            "upper": 28.644185460286177,
+            "lower": 25.13381453971382,
+            "position": 0.7253323132790281,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 26.82,
-            "mid": 23.858999999999998,
-            "upper": 27.660204545930142,
-            "lower": 20.057795454069854,
-            "position": 0.8894818029682554,
+            "close": 27.68,
+            "mid": 24.2035,
+            "upper": 28.07786330253114,
+            "lower": 20.329136697468858,
+            "position": 0.948654363121908,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 26.82,
-            "mid": 21.026949999999996,
-            "upper": 26.574805134193753,
-            "lower": 15.47909486580624,
-            "position": 1.022098167658976,
+            "close": 27.68,
+            "mid": 21.06995,
+            "upper": 26.80685071292854,
+            "lower": 15.333049287071457,
+            "position": 1.0760993897893119,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:07.387Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:36.506Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "002001": {
         "code": "002001",
         "name": "新 和 成",
-        "price": 24.21,
-        "change": -2.69,
-        "quoteDate": "2026-12-04",
-        "marketCap": 744.08,
+        "price": 24.72,
+        "change": 2.11,
+        "quoteDate": "2026-12-07",
+        "marketCap": 759.75,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-05-28",
@@ -4321,64 +4020,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:13.653Z"
+          "fetchedAt": "2026-12-07T09:45:37.904Z"
         },
         "dividendAmount": 1,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "下",
-            "close": 24.21,
-            "mid": 25.190700000000003,
-            "upper": 26.134649596112,
-            "lower": 24.246750403888008,
-            "position": -0.019466295679015703,
+            "label": "中下偏上",
+            "close": 24.72,
+            "mid": 25.136650000000003,
+            "upper": 26.05815621810165,
+            "lower": 24.215143781898355,
+            "position": 0.27392990312190973,
             "samples": 20
           },
           "week": {
             "label": "中下偏下",
-            "close": 24.21,
-            "mid": 26.586899999999996,
-            "upper": 29.881012499596814,
-            "lower": 23.29278750040318,
-            "position": 0.13921997195133498,
+            "close": 24.72,
+            "mid": 26.345349999999996,
+            "upper": 29.436899273422625,
+            "lower": 23.253800726577367,
+            "position": 0.23713018033178787,
             "samples": 20
           },
           "month": {
             "label": "中下偏上",
-            "close": 24.21,
-            "mid": 25.914750000000005,
-            "upper": 33.57683806723077,
-            "lower": 18.252661932769247,
-            "position": 0.38875421523207976,
+            "close": 24.72,
+            "mid": 25.940250000000002,
+            "upper": 33.58284403278756,
+            "lower": 18.297655967212446,
+            "position": 0.42016781247538465,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:13.654Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:37.905Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "000157": {
         "code": "000157",
         "name": "中联重科",
-        "price": 5.86,
-        "change": -1.68,
-        "quoteDate": "2026-12-04",
-        "marketCap": 506.8,
+        "price": 5.96,
+        "change": 1.71,
+        "quoteDate": "2026-12-07",
+        "marketCap": 515.45,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.4,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-09",
@@ -4403,64 +4100,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:16.652Z"
+          "fetchedAt": "2026-12-07T09:45:38.218Z"
         },
         "dividendAmount": 0.4,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中下偏下",
-            "close": 5.86,
-            "mid": 5.9695,
-            "upper": 6.13350914608643,
-            "lower": 5.80549085391357,
-            "position": 0.16617715349150405,
+            "label": "中",
+            "close": 5.96,
+            "mid": 5.965999999999999,
+            "upper": 6.127666323023689,
+            "lower": 5.804333676976309,
+            "position": 0.48144325952437195,
             "samples": 20
           },
           "week": {
             "label": "中下偏上",
-            "close": 5.86,
-            "mid": 6.3915,
-            "upper": 7.5046087098751855,
-            "lower": 5.278391290124814,
-            "position": 0.26125422643597984,
+            "close": 5.96,
+            "mid": 6.32,
+            "upper": 7.347813212602368,
+            "lower": 5.2921867873976325,
+            "position": 0.3248709028129247,
             "samples": 20
           },
           "month": {
             "label": "中下偏下",
-            "close": 5.86,
-            "mid": 7.229499999999999,
-            "upper": 9.232023158417899,
-            "lower": 5.2269768415821,
-            "position": 0.15805638895033375,
+            "close": 5.96,
+            "mid": 7.234499999999999,
+            "upper": 9.223775998950371,
+            "lower": 5.245224001049627,
+            "position": 0.17965732239455945,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:16.652Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:38.218Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "000333": {
         "code": "000333",
         "name": "美的集团",
-        "price": 93.56,
-        "change": 3.58,
-        "quoteDate": "2026-12-04",
-        "marketCap": 7138.98,
+        "price": 94.21,
+        "change": 0.69,
+        "quoteDate": "2026-12-07",
+        "marketCap": 7188.58,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 4.3,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-06-29",
@@ -4485,64 +4180,62 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:48.511Z"
+          "fetchedAt": "2026-12-07T09:45:45.163Z"
         },
         "dividendAmount": 4.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
             "label": "中上偏下",
-            "close": 93.56,
-            "mid": 91.87525,
-            "upper": 96.39788692440594,
-            "lower": 87.35261307559405,
-            "position": 0.6862574896194329,
+            "close": 94.21,
+            "mid": 92.1205,
+            "upper": 96.59069339626376,
+            "lower": 87.65030660373625,
+            "position": 0.7337147204577792,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 93.56,
-            "mid": 86.21375,
-            "upper": 94.13830542917077,
-            "lower": 78.28919457082924,
-            "position": 0.9635118061612649,
+            "close": 94.21,
+            "mid": 86.72349999999999,
+            "upper": 95.3013960707157,
+            "lower": 78.14560392928428,
+            "position": 0.9363832307060908,
             "samples": 20
           },
           "month": {
             "label": "上",
-            "close": 93.56,
-            "mid": 76.97524999999999,
-            "upper": 93.46617306543207,
-            "lower": 60.4843269345679,
-            "position": 1.002844805417976,
+            "close": 94.21,
+            "mid": 77.00774999999999,
+            "upper": 93.63131320257482,
+            "lower": 60.38418679742516,
+            "position": 1.017405618469798,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
-        "historyCount": 650,
+        "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:48.511Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:45.164Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
       "000651": {
         "code": "000651",
         "name": "格力电器",
-        "price": 40.6,
-        "change": 1.6,
-        "quoteDate": "2026-12-04",
-        "marketCap": 2274.17,
+        "price": 40.98,
+        "change": 0.94,
+        "quoteDate": "2026-12-07",
+        "marketCap": 2295.46,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 3,
-          "start": "2025-12-04",
-          "end": "2026-12-04",
+          "start": "2025-12-07",
+          "end": "2026-12-07",
           "events": [
             {
               "exDate": "2026-01-23",
@@ -4567,47 +4260,45 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-04T11:20:51.805Z"
+          "fetchedAt": "2026-12-07T09:45:46.104Z"
         },
         "dividendAmount": 3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
         "trends": {
           "day": {
-            "label": "中上偏下",
-            "close": 40.6,
-            "mid": 40.127,
-            "upper": 41.49292972000759,
-            "lower": 38.76107027999242,
-            "position": 0.6731421437983545,
+            "label": "中上偏上",
+            "close": 40.98,
+            "mid": 40.222500000000004,
+            "upper": 41.54588769829556,
+            "lower": 38.89911230170445,
+            "position": 0.786197310499262,
             "samples": 20
           },
           "week": {
             "label": "中上偏上",
-            "close": 40.6,
-            "mid": 39.040000000000006,
-            "upper": 40.89733141899878,
-            "lower": 37.18266858100123,
-            "position": 0.9199573603403906,
+            "close": 40.98,
+            "mid": 39.166000000000004,
+            "upper": 41.183824571165694,
+            "lower": 37.148175428834314,
+            "position": 0.9494939812711399,
             "samples": 20
           },
           "month": {
             "label": "中上偏上",
-            "close": 40.6,
-            "mid": 38.2481,
-            "upper": 41.8559191695261,
-            "lower": 34.6402808304739,
-            "position": 0.8259448283696726,
+            "close": 40.98,
+            "mid": 38.2671,
+            "upper": 41.92787641491528,
+            "lower": 34.606323585084716,
+            "position": 0.8705361503295714,
             "samples": 20
           },
-          "asOf": "2026-12-04",
+          "asOf": "2026-12-07",
           "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-04T11:20:51.805Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-07T09:45:46.104Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       }
@@ -4628,221 +4319,8 @@
     "running": false
   },
   "status": {
-    "lastAttemptAt": "2026-12-04T11:20:59.125Z",
-    "status": "partial",
-    "errors": [
-      {
-        "code": "601628",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601601",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601318",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601336",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601928",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600011",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600900",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601985",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "003816",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600886",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600795",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600023",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601991",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600236",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600019",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000708",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600018",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601298",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "001872",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600377",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601872",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600096",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601919",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "002001",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000157",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601668",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601186",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601390",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601669",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601800",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600036",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601166",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601838",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601288",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601939",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601398",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601328",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600941",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601728",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600050",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600938",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601857",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600028",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601225",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600188",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "601006",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600025",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000333",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600690",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600887",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "000651",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600519",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600901",
-        "message": "push2his.eastmoney.com: fetch failed"
-      }
-    ]
+    "lastAttemptAt": "2026-12-07T09:45:46.885Z",
+    "status": "ok",
+    "errors": []
   }
 }
