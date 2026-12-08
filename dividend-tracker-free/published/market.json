@@ -1,8 +1,8 @@
 {
   "data": {
     "version": 1,
-    "updatedAt": "2026-12-08T09:35:41.421Z",
-    "startedAt": "2026-12-08T09:35:17.004Z",
+    "updatedAt": "2026-12-08T11:20:58.161Z",
+    "startedAt": "2026-12-08T11:20:32.003Z",
     "reason": "github-after-close",
     "cutoff": "2026-12-08",
     "latestQuoteDate": "2026-12-08",
@@ -10,24 +10,7 @@
     "total": 54,
     "available": 54,
     "successful": 54,
-    "errors": [
-      {
-        "code": "600690",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600901",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600519",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600887",
-        "message": "push2his.eastmoney.com: fetch failed"
-      }
-    ],
+    "errors": [],
     "quotes": {
       "600011": {
         "code": "600011",
@@ -57,7 +40,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:22.803Z"
+          "fetchedAt": "2026-12-08T11:20:38.804Z"
         },
         "dividendAmount": 0.4,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -94,7 +77,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:22.804Z",
+        "fetchedAt": "2026-12-08T11:20:38.805Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -147,7 +130,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:25.856Z"
+          "fetchedAt": "2026-12-08T11:20:43.280Z"
         },
         "dividendAmount": 0.245,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -184,7 +167,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:25.857Z",
+        "fetchedAt": "2026-12-08T11:20:43.280Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -227,7 +210,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:25.063Z"
+          "fetchedAt": "2026-12-08T11:20:42.286Z"
         },
         "dividendAmount": 0.31,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -264,7 +247,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:25.064Z",
+        "fetchedAt": "2026-12-08T11:20:42.286Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -307,7 +290,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:23.803Z"
+          "fetchedAt": "2026-12-08T11:20:40.947Z"
         },
         "dividendAmount": 0.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -344,7 +327,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:23.804Z",
+        "fetchedAt": "2026-12-08T11:20:40.948Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -377,7 +360,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:35.404Z"
+          "fetchedAt": "2026-12-08T11:20:57.837Z"
         },
         "dividendAmount": 0.205,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -414,7 +397,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:35.405Z",
+        "fetchedAt": "2026-12-08T11:20:57.837Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -457,7 +440,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:33.702Z"
+          "fetchedAt": "2026-12-08T11:20:53.864Z"
         },
         "dividendAmount": 0.217,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -494,7 +477,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:33.702Z",
+        "fetchedAt": "2026-12-08T11:20:53.865Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -537,7 +520,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:30.054Z"
+          "fetchedAt": "2026-12-08T11:20:49.722Z"
         },
         "dividendAmount": 2.016,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -574,7 +557,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:30.054Z",
+        "fetchedAt": "2026-12-08T11:20:49.722Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -607,7 +590,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:36.223Z"
+          "fetchedAt": "2026-12-08T11:20:52.719Z"
         },
         "dividendAmount": 0.0523,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -644,7 +627,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:36.224Z",
+        "fetchedAt": "2026-12-08T11:20:52.719Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -687,7 +670,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:27.570Z"
+          "fetchedAt": "2026-12-08T11:20:46.420Z"
         },
         "dividendAmount": 1.4,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -724,7 +707,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:27.571Z",
+        "fetchedAt": "2026-12-08T11:20:46.420Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -767,7 +750,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:34.910Z"
+          "fetchedAt": "2026-12-08T11:20:55.273Z"
         },
         "dividendAmount": 0.52,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -804,7 +787,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:34.911Z",
+        "fetchedAt": "2026-12-08T11:20:55.274Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -847,7 +830,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:25.275Z"
+          "fetchedAt": "2026-12-08T11:20:42.552Z"
         },
         "dividendAmount": 0.363,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -884,7 +867,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:25.276Z",
+        "fetchedAt": "2026-12-08T11:20:42.553Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -927,7 +910,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:26.405Z"
+          "fetchedAt": "2026-12-08T11:20:45.141Z"
         },
         "dividendAmount": 0.74,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -964,7 +947,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:26.406Z",
+        "fetchedAt": "2026-12-08T11:20:45.141Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -977,8 +960,8 @@
         "quoteDate": "2026-12-08",
         "marketCap": 18776.23,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 51.98123,
           "start": "2025-12-08",
@@ -1007,7 +990,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:41.225Z"
+          "fetchedAt": "2026-12-08T11:20:57.753Z"
         },
         "dividendAmount": 51.98123,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1044,10 +1027,8 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:41.225Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-08T11:20:57.753Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
@@ -1059,8 +1040,8 @@
         "quoteDate": "2026-12-08",
         "marketCap": 2121,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.89151,
           "start": "2025-12-08",
@@ -1079,7 +1060,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:40.533Z"
+          "fetchedAt": "2026-12-08T11:20:56.196Z"
         },
         "dividendAmount": 0.89151,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1116,10 +1097,8 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:40.533Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-08T11:20:56.196Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
@@ -1151,7 +1130,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:24.040Z"
+          "fetchedAt": "2026-12-08T11:20:41.114Z"
         },
         "dividendAmount": 0.141,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1188,7 +1167,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:24.041Z",
+        "fetchedAt": "2026-12-08T11:20:41.114Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1221,7 +1200,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:23.935Z"
+          "fetchedAt": "2026-12-08T11:20:41.037Z"
         },
         "dividendAmount": 0.5081,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1258,7 +1237,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:23.936Z",
+        "fetchedAt": "2026-12-08T11:20:41.037Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1271,8 +1250,8 @@
         "quoteDate": "2026-12-08",
         "marketCap": 2188.57,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 1.38,
           "start": "2025-12-08",
@@ -1301,7 +1280,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:41.420Z"
+          "fetchedAt": "2026-12-08T11:20:57.001Z"
         },
         "dividendAmount": 1.38,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1338,10 +1317,8 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:41.421Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-08T11:20:57.001Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
@@ -1383,7 +1360,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:23.016Z"
+          "fetchedAt": "2026-12-08T11:20:39.278Z"
         },
         "dividendAmount": 1,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1420,7 +1397,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:23.017Z",
+        "fetchedAt": "2026-12-08T11:20:39.278Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1433,8 +1410,8 @@
         "quoteDate": "2026-12-08",
         "marketCap": 470.88,
         "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "腾讯不复权日线",
-        "verified": false,
+        "source": "东方财富不复权日线",
+        "verified": true,
         "dividend": {
           "amount": 0.3,
           "start": "2025-12-08",
@@ -1463,7 +1440,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:40.890Z"
+          "fetchedAt": "2026-12-08T11:20:58.160Z"
         },
         "dividendAmount": 0.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1500,10 +1477,8 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:40.891Z",
-        "errors": [
-          "push2his.eastmoney.com: fetch failed"
-        ],
+        "fetchedAt": "2026-12-08T11:20:58.161Z",
+        "errors": [],
         "warnings": [],
         "status": "ok"
       },
@@ -1545,7 +1520,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:29.954Z"
+          "fetchedAt": "2026-12-08T11:20:50.771Z"
         },
         "dividendAmount": 0.5641,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1582,7 +1557,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:29.955Z",
+        "fetchedAt": "2026-12-08T11:20:50.771Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1625,7 +1600,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:33.718Z"
+          "fetchedAt": "2026-12-08T11:20:53.343Z"
         },
         "dividendAmount": 1.29205,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1662,7 +1637,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:33.718Z",
+        "fetchedAt": "2026-12-08T11:20:53.344Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1705,7 +1680,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:32.393Z"
+          "fetchedAt": "2026-12-08T11:20:52.012Z"
         },
         "dividendAmount": 4.7112,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1742,7 +1717,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:32.394Z",
+        "fetchedAt": "2026-12-08T11:20:52.013Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1785,7 +1760,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:34.873Z"
+          "fetchedAt": "2026-12-08T11:20:54.901Z"
         },
         "dividendAmount": 0.22177,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1822,7 +1797,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:34.874Z",
+        "fetchedAt": "2026-12-08T11:20:54.901Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1865,7 +1840,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:29.788Z"
+          "fetchedAt": "2026-12-08T11:20:49.757Z"
         },
         "dividendAmount": 1.066,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1902,7 +1877,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:29.789Z",
+        "fetchedAt": "2026-12-08T11:20:49.758Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -1935,7 +1910,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:28.855Z"
+          "fetchedAt": "2026-12-08T11:20:47.361Z"
         },
         "dividendAmount": 0.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -1972,7 +1947,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:28.855Z",
+        "fetchedAt": "2026-12-08T11:20:47.361Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2015,7 +1990,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:34.711Z"
+          "fetchedAt": "2026-12-08T11:20:54.199Z"
         },
         "dividendAmount": 0.967,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2052,7 +2027,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:34.711Z",
+        "fetchedAt": "2026-12-08T11:20:54.199Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2105,7 +2080,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:31.751Z"
+          "fetchedAt": "2026-12-08T11:20:50.894Z"
         },
         "dividendAmount": 0.3792,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2142,7 +2117,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:31.752Z",
+        "fetchedAt": "2026-12-08T11:20:50.895Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2195,7 +2170,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:25.975Z"
+          "fetchedAt": "2026-12-08T11:20:43.316Z"
         },
         "dividendAmount": 0.4853,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2232,7 +2207,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:25.976Z",
+        "fetchedAt": "2026-12-08T11:20:43.316Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2275,7 +2250,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:21.850Z"
+          "fetchedAt": "2026-12-08T11:20:37.766Z"
         },
         "dividendAmount": 2.73,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2312,7 +2287,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:21.851Z",
+        "fetchedAt": "2026-12-08T11:20:37.766Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2355,7 +2330,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:31.955Z"
+          "fetchedAt": "2026-12-08T11:20:51.837Z"
         },
         "dividendAmount": 0.3247,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2392,7 +2367,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:31.956Z",
+        "fetchedAt": "2026-12-08T11:20:51.838Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2435,7 +2410,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:21.853Z"
+          "fetchedAt": "2026-12-08T11:20:37.627Z"
         },
         "dividendAmount": 2.73,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2472,7 +2447,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:21.854Z",
+        "fetchedAt": "2026-12-08T11:20:37.628Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2525,7 +2500,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:28.863Z"
+          "fetchedAt": "2026-12-08T11:20:48.670Z"
         },
         "dividendAmount": 0.23174,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2562,7 +2537,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:28.863Z",
+        "fetchedAt": "2026-12-08T11:20:48.671Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2615,7 +2590,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:30.762Z"
+          "fetchedAt": "2026-12-08T11:20:51.535Z"
         },
         "dividendAmount": 0.4614,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2652,7 +2627,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:30.763Z",
+        "fetchedAt": "2026-12-08T11:20:51.535Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2695,7 +2670,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:22.095Z"
+          "fetchedAt": "2026-12-08T11:20:47.517Z"
         },
         "dividendAmount": 1.57,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2732,7 +2707,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:22.096Z",
+        "fetchedAt": "2026-12-08T11:20:47.517Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2775,7 +2750,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:21.871Z"
+          "fetchedAt": "2026-12-08T11:20:37.638Z"
         },
         "dividendAmount": 0.976,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2812,7 +2787,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:21.872Z",
+        "fetchedAt": "2026-12-08T11:20:37.638Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2845,7 +2820,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:28.377Z"
+          "fetchedAt": "2026-12-08T11:20:47.527Z"
         },
         "dividendAmount": 0.2718,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2882,7 +2857,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:28.377Z",
+        "fetchedAt": "2026-12-08T11:20:47.527Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2915,7 +2890,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:29.698Z"
+          "fetchedAt": "2026-12-08T11:20:48.814Z"
         },
         "dividendAmount": 0.10552,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -2952,7 +2927,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:29.698Z",
+        "fetchedAt": "2026-12-08T11:20:48.815Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -2995,7 +2970,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:32.345Z"
+          "fetchedAt": "2026-12-08T11:20:52.581Z"
         },
         "dividendAmount": 0.2514,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3032,7 +3007,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:32.346Z",
+        "fetchedAt": "2026-12-08T11:20:52.582Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3075,7 +3050,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:29.222Z"
+          "fetchedAt": "2026-12-08T11:20:49.243Z"
         },
         "dividendAmount": 0.19573,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3112,7 +3087,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:29.222Z",
+        "fetchedAt": "2026-12-08T11:20:49.243Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3155,7 +3130,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:30.911Z"
+          "fetchedAt": "2026-12-08T11:20:50.337Z"
         },
         "dividendAmount": 1.41,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3192,7 +3167,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:30.911Z",
+        "fetchedAt": "2026-12-08T11:20:50.338Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3235,7 +3210,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:33.552Z"
+          "fetchedAt": "2026-12-08T11:20:53.890Z"
         },
         "dividendAmount": 0.51,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3272,7 +3247,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:33.552Z",
+        "fetchedAt": "2026-12-08T11:20:53.890Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3315,7 +3290,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:27.266Z"
+          "fetchedAt": "2026-12-08T11:20:46.031Z"
         },
         "dividendAmount": 0.38,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3352,7 +3327,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:27.267Z",
+        "fetchedAt": "2026-12-08T11:20:46.032Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3395,7 +3370,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:26.866Z"
+          "fetchedAt": "2026-12-08T11:20:44.999Z"
         },
         "dividendAmount": 0.87,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3432,7 +3407,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:26.867Z",
+        "fetchedAt": "2026-12-08T11:20:45.000Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3475,7 +3450,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:23.083Z"
+          "fetchedAt": "2026-12-08T11:20:39.293Z"
         },
         "dividendAmount": 0.5,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3512,7 +3487,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:23.084Z",
+        "fetchedAt": "2026-12-08T11:20:39.293Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3555,7 +3530,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:31.091Z"
+          "fetchedAt": "2026-12-08T11:20:51.736Z"
         },
         "dividendAmount": 0.3887,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3592,7 +3567,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:31.091Z",
+        "fetchedAt": "2026-12-08T11:20:51.737Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3645,7 +3620,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:22.986Z"
+          "fetchedAt": "2026-12-08T11:20:39.985Z"
         },
         "dividendAmount": 0.2,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3682,7 +3657,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:22.987Z",
+        "fetchedAt": "2026-12-08T11:20:39.986Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3735,7 +3710,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:24.970Z"
+          "fetchedAt": "2026-12-08T11:20:41.958Z"
         },
         "dividendAmount": 0.216,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3772,7 +3747,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:24.971Z",
+        "fetchedAt": "2026-12-08T11:20:41.959Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3805,7 +3780,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:23.725Z"
+          "fetchedAt": "2026-12-08T11:20:40.185Z"
         },
         "dividendAmount": 0.086,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3842,7 +3817,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:23.726Z",
+        "fetchedAt": "2026-12-08T11:20:40.185Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3885,7 +3860,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:25.415Z"
+          "fetchedAt": "2026-12-08T11:20:43.170Z"
         },
         "dividendAmount": 0.6457954,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -3922,7 +3897,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:25.416Z",
+        "fetchedAt": "2026-12-08T11:20:43.171Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -3965,7 +3940,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:26.618Z"
+          "fetchedAt": "2026-12-08T11:20:44.564Z"
         },
         "dividendAmount": 0.999,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -4002,7 +3977,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:26.619Z",
+        "fetchedAt": "2026-12-08T11:20:44.565Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -4045,7 +4020,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:27.661Z"
+          "fetchedAt": "2026-12-08T11:20:46.402Z"
         },
         "dividendAmount": 1,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -4082,7 +4057,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:27.662Z",
+        "fetchedAt": "2026-12-08T11:20:46.403Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -4125,7 +4100,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:28.020Z"
+          "fetchedAt": "2026-12-08T11:20:47.493Z"
         },
         "dividendAmount": 0.4,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -4162,87 +4137,7 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:28.021Z",
-        "errors": [],
-        "warnings": [],
-        "status": "ok"
-      },
-      "000651": {
-        "code": "000651",
-        "name": "格力电器",
-        "price": 40.56,
-        "change": -1.02,
-        "quoteDate": "2026-12-08",
-        "marketCap": 2271.93,
-        "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
-        "source": "东方财富不复权日线",
-        "verified": true,
-        "dividend": {
-          "amount": 3,
-          "start": "2025-12-08",
-          "end": "2026-12-08",
-          "events": [
-            {
-              "exDate": "2026-01-23",
-              "reportDate": "2025-09-30",
-              "cashPer10": 10,
-              "cashPerShare": 1,
-              "bonusPer10": 0,
-              "transferPer10": 0,
-              "plan": "10派10.00元(含税,扣税后9.00元)",
-              "progress": "实施分配"
-            },
-            {
-              "exDate": "2026-08-27",
-              "reportDate": "2025-12-31",
-              "cashPer10": 20,
-              "cashPerShare": 2,
-              "bonusPer10": 0,
-              "transferPer10": 0,
-              "plan": "10派20.00元(含税,扣税后18.00元)",
-              "progress": "实施分配"
-            }
-          ],
-          "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
-          "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:36.043Z"
-        },
-        "dividendAmount": 3,
-        "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
-        "trends": {
-          "day": {
-            "label": "中上偏下",
-            "close": 40.56,
-            "mid": 40.295500000000004,
-            "upper": 41.520579181114435,
-            "lower": 39.07042081888557,
-            "position": 0.607952205897168,
-            "samples": 20
-          },
-          "week": {
-            "label": "中上偏上",
-            "close": 40.56,
-            "mid": 39.145,
-            "upper": 41.09445633446867,
-            "lower": 37.19554366553134,
-            "position": 0.8629216964189316,
-            "samples": 20
-          },
-          "month": {
-            "label": "中上偏上",
-            "close": 40.56,
-            "mid": 38.2461,
-            "upper": 41.848742469077386,
-            "lower": 34.64345753092261,
-            "position": 0.8211392776081632,
-            "samples": 20
-          },
-          "asOf": "2026-12-08",
-          "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
-        },
-        "historyCount": 651,
-        "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:36.044Z",
+        "fetchedAt": "2026-12-08T11:20:47.493Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -4285,7 +4180,7 @@
           ],
           "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
           "provider": "东方财富已实施分红",
-          "fetchedAt": "2026-12-08T09:35:36.425Z"
+          "fetchedAt": "2026-12-08T11:20:55.121Z"
         },
         "dividendAmount": 4.3,
         "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
@@ -4322,7 +4217,87 @@
         },
         "historyCount": 651,
         "historyProvider": "腾讯前复权历史日线",
-        "fetchedAt": "2026-12-08T09:35:36.426Z",
+        "fetchedAt": "2026-12-08T11:20:55.121Z",
+        "errors": [],
+        "warnings": [],
+        "status": "ok"
+      },
+      "000651": {
+        "code": "000651",
+        "name": "格力电器",
+        "price": 40.56,
+        "change": -1.02,
+        "quoteDate": "2026-12-08",
+        "marketCap": 2271.93,
+        "marketCapBasis": "腾讯行情总市值（含同一证券对应的总股本）",
+        "source": "东方财富不复权日线",
+        "verified": true,
+        "dividend": {
+          "amount": 3,
+          "start": "2025-12-08",
+          "end": "2026-12-08",
+          "events": [
+            {
+              "exDate": "2026-01-23",
+              "reportDate": "2025-09-30",
+              "cashPer10": 10,
+              "cashPerShare": 1,
+              "bonusPer10": 0,
+              "transferPer10": 0,
+              "plan": "10派10.00元(含税,扣税后9.00元)",
+              "progress": "实施分配"
+            },
+            {
+              "exDate": "2026-08-27",
+              "reportDate": "2025-12-31",
+              "cashPer10": 20,
+              "cashPerShare": 2,
+              "bonusPer10": 0,
+              "transferPer10": 0,
+              "plan": "10派20.00元(含税,扣税后18.00元)",
+              "progress": "实施分配"
+            }
+          ],
+          "adjustment": "期间送转股后按当前股本折算；不含配股和股份回购",
+          "provider": "东方财富已实施分红",
+          "fetchedAt": "2026-12-08T11:20:58.138Z"
+        },
+        "dividendAmount": 3,
+        "dividendSource": "过去12个月已实施税前现金分红（除息日期口径）",
+        "trends": {
+          "day": {
+            "label": "中上偏下",
+            "close": 40.56,
+            "mid": 40.295500000000004,
+            "upper": 41.520579181114435,
+            "lower": 39.07042081888557,
+            "position": 0.607952205897168,
+            "samples": 20
+          },
+          "week": {
+            "label": "中上偏上",
+            "close": 40.56,
+            "mid": 39.145,
+            "upper": 41.09445633446867,
+            "lower": 37.19554366553134,
+            "position": 0.8629216964189316,
+            "samples": 20
+          },
+          "month": {
+            "label": "中上偏上",
+            "close": 40.56,
+            "mid": 38.2461,
+            "upper": 41.848742469077386,
+            "lower": 34.64345753092261,
+            "position": 0.8211392776081632,
+            "samples": 20
+          },
+          "asOf": "2026-12-08",
+          "basis": "前复权收盘价，BOLL(20,2)，周/月含截至收盘的当前周期"
+        },
+        "historyCount": 651,
+        "historyProvider": "腾讯前复权历史日线",
+        "fetchedAt": "2026-12-08T11:20:58.138Z",
         "errors": [],
         "warnings": [],
         "status": "ok"
@@ -4344,25 +4319,8 @@
     "running": false
   },
   "status": {
-    "lastAttemptAt": "2026-12-08T09:35:41.421Z",
-    "status": "partial",
-    "errors": [
-      {
-        "code": "600690",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600901",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600519",
-        "message": "push2his.eastmoney.com: fetch failed"
-      },
-      {
-        "code": "600887",
-        "message": "push2his.eastmoney.com: fetch failed"
-      }
-    ]
+    "lastAttemptAt": "2026-12-08T11:20:58.161Z",
+    "status": "ok",
+    "errors": []
   }
 }
